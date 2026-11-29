@@ -1,16 +1,16 @@
 // Automatisch erzeugt von scripts/import-bank.mjs – nicht von Hand bearbeiten.
 window.BANK = {
- "updated": "2026-11-29T16:20:16.090Z",
+ "updated": "2026-11-29T20:41:51.067Z",
  "chars": {
   "Gildenbank": {
-   "updated": "2026-11-29T16:12:42.000Z",
+   "updated": "2026-11-29T20:40:45.000Z",
    "bankUpdated": "2026-11-29T08:07:58.000Z",
    "money": 303,
    "items": []
   }
  },
  "guild": {
-  "updated": "2026-11-29T16:13:17.000Z",
+  "updated": "2026-11-29T20:40:58.000Z",
   "money": 425000,
   "tabs": [
    {
@@ -54,30 +54,30 @@ window.BANK = {
       "atLeast": true
      },
      {
-      "id": 255725,
-      "name": "Handbuch: Überragender Heiltrank",
-      "q": 2,
+      "id": 4496,
+      "name": "Kleiner brauner Beutel",
+      "q": 1,
       "n": 1,
       "where": "Fach 1",
-      "since": "2026-11-26T20:06:44.000Z",
+      "since": "2026-11-29T20:40:57.000Z",
       "atLeast": false
      },
      {
-      "id": 2318,
-      "name": "Leichtes Leder",
+      "id": 4241,
+      "name": "Grüne Wolltasche",
       "q": 1,
-      "n": 9,
+      "n": 1,
       "where": "Fach 1",
       "since": "2026-11-27T16:32:21.000Z",
       "atLeast": false
      },
      {
-      "id": 2319,
-      "name": "Mittleres Leder",
+      "id": 4496,
+      "name": "Kleiner brauner Beutel",
       "q": 1,
-      "n": 5,
+      "n": 1,
       "where": "Fach 1",
-      "since": "2026-11-27T16:32:21.000Z",
+      "since": "2026-11-29T20:40:57.000Z",
       "atLeast": false
      },
      {
@@ -123,15 +123,6 @@ window.BANK = {
       "n": 5,
       "where": "Fach 1",
       "since": "2026-11-28T10:28:11.000Z",
-      "atLeast": false
-     },
-     {
-      "id": 4241,
-      "name": "Grüne Wolltasche",
-      "q": 1,
-      "n": 1,
-      "where": "Fach 1",
-      "since": "2026-11-27T16:32:21.000Z",
       "atLeast": false
      },
      {
@@ -225,6 +216,42 @@ window.BANK = {
       "atLeast": false
      },
      {
+      "id": 4265,
+      "name": "Schweres Rüstungsset",
+      "q": 1,
+      "n": 2,
+      "where": "Fach 1",
+      "since": "2026-11-29T08:07:58.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 2318,
+      "name": "Leichtes Leder",
+      "q": 1,
+      "n": 9,
+      "where": "Fach 1",
+      "since": "2026-11-27T16:32:21.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 255725,
+      "name": "Handbuch: Überragender Heiltrank",
+      "q": 2,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-26T20:06:44.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 2319,
+      "name": "Mittleres Leder",
+      "q": 1,
+      "n": 5,
+      "where": "Fach 1",
+      "since": "2026-11-27T16:32:21.000Z",
+      "atLeast": false
+     },
+     {
       "id": 213544,
       "name": "Schriftrolle: TOPAZ YORAK",
       "q": 1,
@@ -243,12 +270,30 @@ window.BANK = {
       "atLeast": false
      },
      {
+      "id": 2304,
+      "name": "Leichtes Rüstungsset",
+      "q": 1,
+      "n": 2,
+      "where": "Fach 1",
+      "since": "2026-11-29T20:40:57.000Z",
+      "atLeast": false
+     },
+     {
       "id": 17413,
       "name": "Kodex: Gebet der Seelenstärke",
       "q": 3,
       "n": 1,
       "where": "Fach 1",
       "since": "2026-11-29T08:07:58.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 19232,
+      "name": "Bestien 4",
+      "q": 3,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-29T20:40:57.000Z",
       "atLeast": false
      },
      {
@@ -270,15 +315,6 @@ window.BANK = {
       "atLeast": false
      },
      {
-      "id": 4265,
-      "name": "Schweres Rüstungsset",
-      "q": 1,
-      "n": 2,
-      "where": "Fach 1",
-      "since": "2026-11-29T08:07:58.000Z",
-      "atLeast": false
-     },
-     {
       "id": 248683,
       "name": "Abgefangene Kiste: Erz des Lehrlings",
       "q": 1,
@@ -294,6 +330,33 @@ window.BANK = {
       "n": 1,
       "where": "Fach 1",
       "since": "2026-11-26T20:06:44.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 248682,
+      "name": "Abgefangene Kiste: Kräuter des Lehrlings",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-29T20:40:57.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 248692,
+      "name": "Abgefangene Kiste: Erz des Experten",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-29T20:40:57.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 248685,
+      "name": "Abgefangene Kiste: Kuriositäten des Lehrlings",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-29T20:40:57.000Z",
       "atLeast": false
      },
      {
@@ -440,6 +503,16 @@ window.BANK = {
     "t": "2026-11-25T22:19:24.000Z",
     "type": "deposit",
     "who": "Gildenbank Donnerbalken",
+    "id": 248703,
+    "name": "Abgefangene Kiste: Barren des Lehrlings",
+    "q": 2,
+    "n": 2,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-25T22:19:24.000Z",
+    "type": "deposit",
+    "who": "Gildenbank Donnerbalken",
     "id": 6373,
     "name": "Elixier der Feuermacht",
     "q": 1,
@@ -454,16 +527,6 @@ window.BANK = {
     "name": "Abgefangene Kiste: Erz des Lehrlings",
     "q": 1,
     "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-25T22:19:24.000Z",
-    "type": "deposit",
-    "who": "Gildenbank Donnerbalken",
-    "id": 248703,
-    "name": "Abgefangene Kiste: Barren des Lehrlings",
-    "q": 2,
-    "n": 2,
     "tab": "Fach 1"
    },
    {
@@ -550,28 +613,18 @@ window.BANK = {
     "t": "2026-11-27T13:32:23.000Z",
     "type": "deposit",
     "who": "Diond Abendstern",
-    "id": 10606,
-    "name": "Bauplan: Fallschirm-Umhang",
-    "q": 2,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-27T13:32:23.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 10606,
-    "name": "Bauplan: Fallschirm-Umhang",
-    "q": 2,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-27T13:32:23.000Z",
-    "type": "deposit",
-    "who": "",
     "id": 8387,
     "name": "Muster: Große Voodoomaske",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-27T13:32:23.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 10606,
+    "name": "Bauplan: Fallschirm-Umhang",
     "q": 2,
     "n": 1,
     "tab": "Fach 1"
@@ -580,6 +633,16 @@ window.BANK = {
     "t": "2026-11-27T13:32:23.000Z",
     "type": "deposit",
     "who": "Diond Abendstern",
+    "id": 10606,
+    "name": "Bauplan: Fallschirm-Umhang",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-27T13:32:23.000Z",
+    "type": "deposit",
+    "who": "",
     "id": 8387,
     "name": "Muster: Große Voodoomaske",
     "q": 2,
@@ -589,11 +652,11 @@ window.BANK = {
    {
     "t": "2026-11-27T14:32:23.000Z",
     "type": "deposit",
-    "who": "Kalter Wind",
-    "id": 4232,
-    "name": "Mittlerer Balg",
-    "q": 1,
-    "n": 1,
+    "who": "",
+    "id": 249428,
+    "name": "Makelloser Balg",
+    "q": 2,
+    "n": 3,
     "tab": "Fach 1"
    },
    {
@@ -619,21 +682,21 @@ window.BANK = {
    {
     "t": "2026-11-27T14:32:23.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 249428,
-    "name": "Makelloser Balg",
-    "q": 2,
-    "n": 3,
+    "who": "Kalter Wind",
+    "id": 4232,
+    "name": "Mittlerer Balg",
+    "q": 1,
+    "n": 1,
     "tab": "Fach 1"
    },
    {
     "t": "2026-11-27T14:32:23.000Z",
     "type": "deposit",
     "who": "Kalter Wind",
-    "id": 249428,
-    "name": "Makelloser Balg",
-    "q": 2,
-    "n": 3,
+    "id": 2318,
+    "name": "Leichtes Leder",
+    "q": 1,
+    "n": 9,
     "tab": "Fach 1"
    },
    {
@@ -660,10 +723,10 @@ window.BANK = {
     "t": "2026-11-27T14:32:23.000Z",
     "type": "deposit",
     "who": "Kalter Wind",
-    "id": 2318,
-    "name": "Leichtes Leder",
-    "q": 1,
-    "n": 9,
+    "id": 249428,
+    "name": "Makelloser Balg",
+    "q": 2,
+    "n": 3,
     "tab": "Fach 1"
    },
    {
@@ -849,7 +912,7 @@ window.BANK = {
    {
     "t": "2026-11-28T11:20:54.000Z",
     "type": "deposit",
-    "who": "Najah Babajaga",
+    "who": "",
     "id": 3385,
     "name": "Geringer Manatrank",
     "q": 1,
@@ -859,7 +922,7 @@ window.BANK = {
    {
     "t": "2026-11-28T11:20:54.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Najah Babajaga",
     "id": 3385,
     "name": "Geringer Manatrank",
     "q": 1,
@@ -930,8 +993,8 @@ window.BANK = {
     "t": "2026-11-28T15:39:03.000Z",
     "type": "deposit",
     "who": "Ketheric Morgul",
-    "id": 213544,
-    "name": "Schriftrolle: TOPAZ YORAK",
+    "id": 213545,
+    "name": "Schriftrolle: ZAEHLEZ STARKDEUTIEN",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -940,8 +1003,8 @@ window.BANK = {
     "t": "2026-11-28T15:39:03.000Z",
     "type": "deposit",
     "who": "Ketheric Morgul",
-    "id": 213545,
-    "name": "Schriftrolle: ZAEHLEZ STARKDEUTIEN",
+    "id": 213544,
+    "name": "Schriftrolle: TOPAZ YORAK",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -969,21 +1032,21 @@ window.BANK = {
    {
     "t": "2026-11-28T22:08:00.000Z",
     "type": "deposit",
-    "who": "Razer Deathadder",
-    "id": 252815,
-    "name": "Muster: Lederhelm des Fallenstellers",
-    "q": 3,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-28T22:08:00.000Z",
-    "type": "deposit",
     "who": "",
     "id": 4265,
     "name": "Schweres Rüstungsset",
     "q": 1,
     "n": 2,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T22:08:00.000Z",
+    "type": "deposit",
+    "who": "Razer Deathadder",
+    "id": 252815,
+    "name": "Muster: Lederhelm des Fallenstellers",
+    "q": 3,
+    "n": 1,
     "tab": "Fach 1"
    },
    {
@@ -1009,20 +1072,20 @@ window.BANK = {
    {
     "t": "2026-11-28T23:08:00.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 4636,
-    "name": "Starke Eisenschließkassette",
-    "q": 2,
+    "who": "Tente Deville",
+    "id": 17413,
+    "name": "Kodex: Gebet der Seelenstärke",
+    "q": 3,
     "n": 1,
     "tab": "Fach 1"
    },
    {
     "t": "2026-11-28T23:08:00.000Z",
     "type": "deposit",
-    "who": "Tente Deville",
-    "id": 17413,
-    "name": "Kodex: Gebet der Seelenstärke",
-    "q": 3,
+    "who": "",
+    "id": 4636,
+    "name": "Starke Eisenschließkassette",
+    "q": 2,
     "n": 1,
     "tab": "Fach 1"
    },
@@ -1040,6 +1103,16 @@ window.BANK = {
     "t": "2026-11-29T01:08:00.000Z",
     "type": "deposit",
     "who": "Razer Deathadder",
+    "id": 253978,
+    "name": "Muster: Filigraner Seidenreif",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T01:08:00.000Z",
+    "type": "deposit",
+    "who": "Razer Deathadder",
     "id": 2592,
     "name": "Wollstoff",
     "q": 1,
@@ -1057,16 +1130,6 @@ window.BANK = {
     "tab": "Fach 1"
    },
    {
-    "t": "2026-11-29T01:08:00.000Z",
-    "type": "deposit",
-    "who": "Razer Deathadder",
-    "id": 253978,
-    "name": "Muster: Filigraner Seidenreif",
-    "q": 3,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
     "t": "2026-11-29T01:13:03.000Z",
     "type": "deposit",
     "who": "",
@@ -1099,31 +1162,21 @@ window.BANK = {
    {
     "t": "2026-11-29T16:13:03.000Z",
     "type": "deposit",
-    "who": "Murtgal Blackwood",
-    "id": 12212,
-    "name": "Dschungeleintopf",
-    "q": 1,
-    "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T16:13:03.000Z",
-    "type": "deposit",
-    "who": "Murtgal Blackwood",
-    "id": 12216,
-    "name": "Gewürzter Chilikrebs",
-    "q": 1,
-    "n": 13,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T16:13:03.000Z",
-    "type": "deposit",
     "who": "",
     "id": 12212,
     "name": "Dschungeleintopf",
     "q": 1,
     "n": 14,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "Murtgal Blackwood",
+    "id": 12212,
+    "name": "Dschungeleintopf",
+    "q": 1,
+    "n": 20,
     "tab": "Fach 1"
    },
    {
@@ -1139,11 +1192,11 @@ window.BANK = {
    {
     "t": "2026-11-29T16:13:03.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 12212,
-    "name": "Dschungeleintopf",
+    "who": "Murtgal Blackwood",
+    "id": 12216,
+    "name": "Gewürzter Chilikrebs",
     "q": 1,
-    "n": 20,
+    "n": 13,
     "tab": "Fach 1"
    },
    {
@@ -1154,6 +1207,116 @@ window.BANK = {
     "name": "Dschungeleintopf",
     "q": 1,
     "n": 14,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 12212,
+    "name": "Dschungeleintopf",
+    "q": 1,
+    "n": 20,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 4496,
+    "name": "Kleiner brauner Beutel",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Pinkii Paw",
+    "id": 2304,
+    "name": "Leichtes Rüstungsset",
+    "q": 1,
+    "n": 2,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 2304,
+    "name": "Leichtes Rüstungsset",
+    "q": 1,
+    "n": 2,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Pinkii Paw",
+    "id": 4496,
+    "name": "Kleiner brauner Beutel",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 4496,
+    "name": "Kleiner brauner Beutel",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Dacka Dacka",
+    "id": 248685,
+    "name": "Abgefangene Kiste: Kuriositäten des Lehrlings",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Dacka Dacka",
+    "id": 248682,
+    "name": "Abgefangene Kiste: Kräuter des Lehrlings",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Dacka Dacka",
+    "id": 248692,
+    "name": "Abgefangene Kiste: Erz des Experten",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Pinkii Paw",
+    "id": 4496,
+    "name": "Kleiner brauner Beutel",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T20:40:59.000Z",
+    "type": "deposit",
+    "who": "Tente Deville",
+    "id": 19232,
+    "name": "Bestien 4",
+    "q": 3,
+    "n": 1,
     "tab": "Fach 1"
    }
   ],
@@ -1593,11 +1756,11 @@ window.BANK = {
   ]
  },
  "calendar": {
-  "updated": "2026-11-29T16:13:35.000Z",
+  "updated": "2026-11-29T20:40:45.000Z",
   "events": []
  },
  "inactive": {
-  "updated": "2026-11-29T16:14:05.000Z",
+  "updated": "2026-11-29T20:40:44.000Z",
   "days": 10,
   "names": [
    "Atronik Bogensehne",
@@ -1614,6 +1777,7 @@ window.BANK = {
    "Milky Hots",
    "Negan Iixx",
    "Nule Duskwarden",
+   "Rami Touro",
    "Robert Bobby",
    "Suncho Muncho",
    "Tristan Trollig",
@@ -1625,6 +1789,7 @@ window.BANK = {
  },
  "stacks": {
   "929": 5,
+  "2304": 10,
   "2318": 20,
   "2319": 20,
   "2592": 20,
@@ -1637,6 +1802,7 @@ window.BANK = {
   "4245": 1,
   "4265": 10,
   "4412": 1,
+  "4496": 1,
   "4636": 1,
   "5763": 1,
   "5774": 1,
@@ -1647,11 +1813,15 @@ window.BANK = {
   "12212": 20,
   "12216": 20,
   "17413": 1,
+  "19232": 1,
   "213544": 1,
   "213545": 1,
+  "248682": 5,
   "248683": 5,
+  "248685": 5,
   "248688": 5,
   "248689": 5,
+  "248692": 5,
   "248694": 5,
   "248703": 5,
   "248706": 5,
