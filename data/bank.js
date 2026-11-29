@@ -1,16 +1,16 @@
 // Automatisch erzeugt von scripts/import-bank.mjs – nicht von Hand bearbeiten.
 window.BANK = {
- "updated": "2026-11-28T12:22:55.047Z",
+ "updated": "2026-11-29T16:20:16.090Z",
  "chars": {
   "Gildenbank": {
-   "updated": "2026-11-28T12:21:15.000Z",
-   "bankUpdated": "2026-11-28T12:20:48.000Z",
-   "money": 18,
+   "updated": "2026-11-29T16:12:42.000Z",
+   "bankUpdated": "2026-11-29T08:07:58.000Z",
+   "money": 303,
    "items": []
   }
  },
  "guild": {
-  "updated": "2026-11-28T12:20:53.000Z",
+  "updated": "2026-11-29T16:13:17.000Z",
   "money": 425000,
   "tabs": [
    {
@@ -126,15 +126,6 @@ window.BANK = {
       "atLeast": false
      },
      {
-      "id": 929,
-      "name": "Heiltrank",
-      "q": 1,
-      "n": 5,
-      "where": "Fach 1",
-      "since": "2026-11-28T10:28:11.000Z",
-      "atLeast": false
-     },
-     {
       "id": 4241,
       "name": "Grüne Wolltasche",
       "q": 1,
@@ -153,39 +144,57 @@ window.BANK = {
       "atLeast": false
      },
      {
-      "id": 3874,
-      "name": "Pläne: Polierte Stahlstiefel",
-      "q": 2,
-      "n": 1,
+      "id": 2592,
+      "name": "Wollstoff",
+      "q": 1,
+      "n": 9,
       "where": "Fach 1",
-      "since": "2026-11-28T10:28:11.000Z",
-      "atLeast": false
-     },
-     {
-      "id": 4412,
-      "name": "Bauplan: Mondsichtgewehr",
-      "q": 2,
-      "n": 1,
-      "where": "Fach 1",
-      "since": "2026-11-28T10:28:11.000Z",
+      "since": "2026-11-29T08:07:58.000Z",
       "atLeast": false
      },
      {
       "id": 3745,
       "name": "Rune des Öffnens",
       "q": 1,
-      "n": 5,
+      "n": 11,
       "where": "Fach 1",
       "since": "2026-11-28T10:28:11.000Z",
       "atLeast": false
      },
      {
-      "id": 8387,
-      "name": "Muster: Große Voodoomaske",
+      "id": 12216,
+      "name": "Gewürzter Chilikrebs",
+      "q": 1,
+      "n": 13,
+      "where": "Fach 1",
+      "since": "2026-11-29T16:13:01.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 12212,
+      "name": "Dschungeleintopf",
+      "q": 1,
+      "n": 20,
+      "where": "Fach 1",
+      "since": "2026-11-29T16:13:01.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 12212,
+      "name": "Dschungeleintopf",
+      "q": 1,
+      "n": 14,
+      "where": "Fach 1",
+      "since": "2026-11-29T16:13:01.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 3874,
+      "name": "Pläne: Polierte Stahlstiefel",
       "q": 2,
       "n": 1,
       "where": "Fach 1",
-      "since": "2026-11-27T16:32:21.000Z",
+      "since": "2026-11-28T10:28:11.000Z",
       "atLeast": false
      },
      {
@@ -207,12 +216,66 @@ window.BANK = {
       "atLeast": false
      },
      {
+      "id": 253978,
+      "name": "Muster: Filigraner Seidenreif",
+      "q": 3,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-29T08:07:58.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 213544,
+      "name": "Schriftrolle: TOPAZ YORAK",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-28T20:39:00.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 213545,
+      "name": "Schriftrolle: ZAEHLEZ STARKDEUTIEN",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-28T20:39:00.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 17413,
+      "name": "Kodex: Gebet der Seelenstärke",
+      "q": 3,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-29T08:07:58.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 4636,
+      "name": "Starke Eisenschließkassette",
+      "q": 2,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-29T08:07:58.000Z",
+      "atLeast": false
+     },
+     {
       "id": 3385,
       "name": "Geringer Manatrank",
       "q": 1,
       "n": 3,
       "where": "Fach 1",
       "since": "2026-11-28T12:20:52.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 4265,
+      "name": "Schweres Rüstungsset",
+      "q": 1,
+      "n": 2,
+      "where": "Fach 1",
+      "since": "2026-11-29T08:07:58.000Z",
       "atLeast": false
      },
      {
@@ -258,6 +321,24 @@ window.BANK = {
       "n": 1,
       "where": "Fach 1",
       "since": "2026-11-26T20:06:44.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 248688,
+      "name": "Abgefangene Kiste: Textilien des Gesellen",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-29T08:07:58.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 264054,
+      "name": "Handwerksverfügung: Große Adeptenrobe",
+      "q": 3,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-11-28T20:39:00.000Z",
       "atLeast": false
      },
      {
@@ -319,26 +400,6 @@ window.BANK = {
     "t": "2026-11-25T22:18:49.000Z",
     "type": "deposit",
     "who": "Shari Vari",
-    "id": 10051,
-    "name": "Rote Magiestofftasche",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-25T22:18:49.000Z",
-    "type": "deposit",
-    "who": "Shari Vari",
-    "id": 10051,
-    "name": "Rote Magiestofftasche",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-25T22:18:49.000Z",
-    "type": "deposit",
-    "who": "Shari Vari",
     "id": 5763,
     "name": "Rote Wolltasche",
     "q": 1,
@@ -353,6 +414,36 @@ window.BANK = {
     "name": "Kleines Seidenpack",
     "q": 1,
     "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-25T22:18:49.000Z",
+    "type": "deposit",
+    "who": "Shari Vari",
+    "id": 10051,
+    "name": "Rote Magiestofftasche",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-25T22:18:49.000Z",
+    "type": "deposit",
+    "who": "Shari Vari",
+    "id": 10051,
+    "name": "Rote Magiestofftasche",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-25T22:19:24.000Z",
+    "type": "deposit",
+    "who": "Gildenbank Donnerbalken",
+    "id": 6373,
+    "name": "Elixier der Feuermacht",
+    "q": 1,
+    "n": 14,
     "tab": "Fach 1"
    },
    {
@@ -373,16 +464,6 @@ window.BANK = {
     "name": "Abgefangene Kiste: Barren des Lehrlings",
     "q": 2,
     "n": 2,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-25T22:19:24.000Z",
-    "type": "deposit",
-    "who": "Gildenbank Donnerbalken",
-    "id": 6373,
-    "name": "Elixier der Feuermacht",
-    "q": 1,
-    "n": 14,
     "tab": "Fach 1"
    },
    {
@@ -408,17 +489,17 @@ window.BANK = {
    {
     "t": "2026-11-26T15:06:46.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 248689,
-    "name": "Abgefangene Kiste: Kuriositäten des Gesellen",
-    "q": 1,
+    "who": "Dacka Dacka",
+    "id": 248706,
+    "name": "Abgefangene Kiste: Barren des Gesellen",
+    "q": 2,
     "n": 1,
     "tab": "Fach 1"
    },
    {
     "t": "2026-11-26T15:06:46.000Z",
     "type": "deposit",
-    "who": "Dacka Dacka",
+    "who": "",
     "id": 248706,
     "name": "Abgefangene Kiste: Barren des Gesellen",
     "q": 2,
@@ -439,18 +520,8 @@ window.BANK = {
     "t": "2026-11-26T15:06:46.000Z",
     "type": "deposit",
     "who": "",
-    "id": 248706,
-    "name": "Abgefangene Kiste: Barren des Gesellen",
-    "q": 2,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-26T17:06:46.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 248694,
-    "name": "Abgefangene Kiste: Kuriositäten des Experten",
+    "id": 248689,
+    "name": "Abgefangene Kiste: Kuriositäten des Gesellen",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -466,12 +537,12 @@ window.BANK = {
     "tab": "Fach 1"
    },
    {
-    "t": "2026-11-27T13:32:23.000Z",
+    "t": "2026-11-26T17:06:46.000Z",
     "type": "deposit",
-    "who": "Diond Abendstern",
-    "id": 8387,
-    "name": "Muster: Große Voodoomaske",
-    "q": 2,
+    "who": "",
+    "id": 248694,
+    "name": "Abgefangene Kiste: Kuriositäten des Experten",
+    "q": 1,
     "n": 1,
     "tab": "Fach 1"
    },
@@ -479,6 +550,16 @@ window.BANK = {
     "t": "2026-11-27T13:32:23.000Z",
     "type": "deposit",
     "who": "Diond Abendstern",
+    "id": 10606,
+    "name": "Bauplan: Fallschirm-Umhang",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-27T13:32:23.000Z",
+    "type": "deposit",
+    "who": "",
     "id": 10606,
     "name": "Bauplan: Fallschirm-Umhang",
     "q": 2,
@@ -498,9 +579,9 @@ window.BANK = {
    {
     "t": "2026-11-27T13:32:23.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 10606,
-    "name": "Bauplan: Fallschirm-Umhang",
+    "who": "Diond Abendstern",
+    "id": 8387,
+    "name": "Muster: Große Voodoomaske",
     "q": 2,
     "n": 1,
     "tab": "Fach 1"
@@ -509,50 +590,10 @@ window.BANK = {
     "t": "2026-11-27T14:32:23.000Z",
     "type": "deposit",
     "who": "Kalter Wind",
-    "id": 249428,
-    "name": "Makelloser Balg",
-    "q": 2,
-    "n": 3,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-27T14:32:23.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 249428,
-    "name": "Makelloser Balg",
-    "q": 2,
-    "n": 3,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-27T14:32:23.000Z",
-    "type": "deposit",
-    "who": "Kalter Wind",
-    "id": 2318,
-    "name": "Leichtes Leder",
+    "id": 4232,
+    "name": "Mittlerer Balg",
     "q": 1,
-    "n": 9,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-27T14:32:23.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 2319,
-    "name": "Mittleres Leder",
-    "q": 1,
-    "n": 5,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-27T14:32:23.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 2318,
-    "name": "Leichtes Leder",
-    "q": 1,
-    "n": 9,
+    "n": 1,
     "tab": "Fach 1"
    },
    {
@@ -578,11 +619,51 @@ window.BANK = {
    {
     "t": "2026-11-27T14:32:23.000Z",
     "type": "deposit",
+    "who": "",
+    "id": 249428,
+    "name": "Makelloser Balg",
+    "q": 2,
+    "n": 3,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-27T14:32:23.000Z",
+    "type": "deposit",
     "who": "Kalter Wind",
-    "id": 4232,
-    "name": "Mittlerer Balg",
+    "id": 249428,
+    "name": "Makelloser Balg",
+    "q": 2,
+    "n": 3,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-27T14:32:23.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 2319,
+    "name": "Mittleres Leder",
     "q": 1,
-    "n": 1,
+    "n": 5,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-27T14:32:23.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 2318,
+    "name": "Leichtes Leder",
+    "q": 1,
+    "n": 9,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-27T14:32:23.000Z",
+    "type": "deposit",
+    "who": "Kalter Wind",
+    "id": 2318,
+    "name": "Leichtes Leder",
+    "q": 1,
+    "n": 9,
     "tab": "Fach 1"
    },
    {
@@ -768,7 +849,7 @@ window.BANK = {
    {
     "t": "2026-11-28T11:20:54.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Najah Babajaga",
     "id": 3385,
     "name": "Geringer Manatrank",
     "q": 1,
@@ -778,21 +859,11 @@ window.BANK = {
    {
     "t": "2026-11-28T11:20:54.000Z",
     "type": "deposit",
-    "who": "Najah Babajaga",
+    "who": "",
     "id": 3385,
     "name": "Geringer Manatrank",
     "q": 1,
     "n": 3,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-28T12:20:54.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 5774,
-    "name": "Muster: Grünes Seidenpack",
-    "q": 2,
-    "n": 1,
     "tab": "Fach 1"
    },
    {
@@ -803,6 +874,286 @@ window.BANK = {
     "name": "Muster: Grünes Seidenpack",
     "q": 2,
     "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T12:20:54.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 5774,
+    "name": "Muster: Grünes Seidenpack",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T15:39:02.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 264054,
+    "name": "Handwerksverfügung: Große Adeptenrobe",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T15:39:02.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 3745,
+    "name": "Rune des Öffnens",
+    "q": 1,
+    "n": 6,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T15:39:02.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 213545,
+    "name": "Schriftrolle: ZAEHLEZ STARKDEUTIEN",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T15:39:02.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 213544,
+    "name": "Schriftrolle: TOPAZ YORAK",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T15:39:03.000Z",
+    "type": "deposit",
+    "who": "Ketheric Morgul",
+    "id": 213544,
+    "name": "Schriftrolle: TOPAZ YORAK",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T15:39:03.000Z",
+    "type": "deposit",
+    "who": "Ketheric Morgul",
+    "id": 213545,
+    "name": "Schriftrolle: ZAEHLEZ STARKDEUTIEN",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T15:39:03.000Z",
+    "type": "deposit",
+    "who": "Ketheric Morgul",
+    "id": 264054,
+    "name": "Handwerksverfügung: Große Adeptenrobe",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T15:39:03.000Z",
+    "type": "deposit",
+    "who": "Ketheric Morgul",
+    "id": 3745,
+    "name": "Rune des Öffnens",
+    "q": 1,
+    "n": 6,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T22:08:00.000Z",
+    "type": "deposit",
+    "who": "Razer Deathadder",
+    "id": 252815,
+    "name": "Muster: Lederhelm des Fallenstellers",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T22:08:00.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 4265,
+    "name": "Schweres Rüstungsset",
+    "q": 1,
+    "n": 2,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T22:08:01.000Z",
+    "type": "deposit",
+    "who": "Rhainer Wein",
+    "id": 4265,
+    "name": "Schweres Rüstungsset",
+    "q": 1,
+    "n": 2,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T22:13:03.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 252815,
+    "name": "Muster: Lederhelm des Fallenstellers",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T23:08:00.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 4636,
+    "name": "Starke Eisenschließkassette",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T23:08:00.000Z",
+    "type": "deposit",
+    "who": "Tente Deville",
+    "id": 17413,
+    "name": "Kodex: Gebet der Seelenstärke",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-28T23:08:01.000Z",
+    "type": "deposit",
+    "who": "Boandlgrama Kerschgeist",
+    "id": 4636,
+    "name": "Starke Eisenschließkassette",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T01:08:00.000Z",
+    "type": "deposit",
+    "who": "Razer Deathadder",
+    "id": 2592,
+    "name": "Wollstoff",
+    "q": 1,
+    "n": 9,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T01:08:00.000Z",
+    "type": "deposit",
+    "who": "Razer Deathadder",
+    "id": 248688,
+    "name": "Abgefangene Kiste: Textilien des Gesellen",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T01:08:00.000Z",
+    "type": "deposit",
+    "who": "Razer Deathadder",
+    "id": 253978,
+    "name": "Muster: Filigraner Seidenreif",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T01:13:03.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 248688,
+    "name": "Abgefangene Kiste: Textilien des Gesellen",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T01:13:03.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 253978,
+    "name": "Muster: Filigraner Seidenreif",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T01:13:03.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 2592,
+    "name": "Wollstoff",
+    "q": 1,
+    "n": 9,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "Murtgal Blackwood",
+    "id": 12212,
+    "name": "Dschungeleintopf",
+    "q": 1,
+    "n": 20,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "Murtgal Blackwood",
+    "id": 12216,
+    "name": "Gewürzter Chilikrebs",
+    "q": 1,
+    "n": 13,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 12212,
+    "name": "Dschungeleintopf",
+    "q": 1,
+    "n": 14,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 12216,
+    "name": "Gewürzter Chilikrebs",
+    "q": 1,
+    "n": 13,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 12212,
+    "name": "Dschungeleintopf",
+    "q": 1,
+    "n": 20,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "Murtgal Blackwood",
+    "id": 12212,
+    "name": "Dschungeleintopf",
+    "q": 1,
+    "n": 14,
     "tab": "Fach 1"
    }
   ],
@@ -816,14 +1167,14 @@ window.BANK = {
    {
     "t": "2026-11-10T22:02:06.000Z",
     "type": "deposit",
-    "who": "Kuni Runde",
-    "amount": 5000
+    "who": "Taruuk Eichenhuf",
+    "amount": 1000
    },
    {
     "t": "2026-11-10T22:02:06.000Z",
     "type": "deposit",
-    "who": "Taruuk Eichenhuf",
-    "amount": 1000
+    "who": "Kuni Runde",
+    "amount": 5000
    },
    {
     "t": "2026-11-10T22:04:40.000Z",
@@ -858,6 +1209,12 @@ window.BANK = {
    {
     "t": "2026-11-13T21:02:06.000Z",
     "type": "deposit",
+    "who": "Tente Deville",
+    "amount": 20000
+   },
+   {
+    "t": "2026-11-13T21:02:06.000Z",
+    "type": "deposit",
     "who": "Aus Noxar",
     "amount": 5000
    },
@@ -866,12 +1223,6 @@ window.BANK = {
     "type": "deposit",
     "who": "Darius Lichtban",
     "amount": 40000
-   },
-   {
-    "t": "2026-11-13T21:02:06.000Z",
-    "type": "deposit",
-    "who": "Tente Deville",
-    "amount": 20000
    },
    {
     "t": "2026-11-13T21:04:40.000Z",
@@ -925,13 +1276,13 @@ window.BANK = {
     "t": "2026-11-15T16:02:06.000Z",
     "type": "deposit",
     "who": "Taruuk Eichenhuf",
-    "amount": 796
+    "amount": 10000
    },
    {
     "t": "2026-11-15T16:02:06.000Z",
     "type": "deposit",
     "who": "Taruuk Eichenhuf",
-    "amount": 10000
+    "amount": 796
    },
    {
     "t": "2026-11-15T16:04:40.000Z",
@@ -1098,24 +1449,6 @@ window.BANK = {
    {
     "t": "2026-11-24T09:01:01.000Z",
     "type": "deposit",
-    "who": "",
-    "amount": 400
-   },
-   {
-    "t": "2026-11-24T09:01:01.000Z",
-    "type": "deposit",
-    "who": "Jankon Donnerpfeil",
-    "amount": 20000
-   },
-   {
-    "t": "2026-11-24T09:01:01.000Z",
-    "type": "deposit",
-    "who": "Jankon Donnerpfeil",
-    "amount": 1232
-   },
-   {
-    "t": "2026-11-24T09:01:01.000Z",
-    "type": "deposit",
     "who": "Jankon Donnerpfeil",
     "amount": 400
    },
@@ -1128,8 +1461,26 @@ window.BANK = {
    {
     "t": "2026-11-24T09:01:01.000Z",
     "type": "deposit",
+    "who": "Jankon Donnerpfeil",
+    "amount": 1232
+   },
+   {
+    "t": "2026-11-24T09:01:01.000Z",
+    "type": "deposit",
     "who": "",
     "amount": 1232
+   },
+   {
+    "t": "2026-11-24T09:01:01.000Z",
+    "type": "deposit",
+    "who": "",
+    "amount": 400
+   },
+   {
+    "t": "2026-11-24T09:01:01.000Z",
+    "type": "deposit",
+    "who": "Jankon Donnerpfeil",
+    "amount": 20000
    },
    {
     "t": "2026-11-24T10:01:01.000Z",
@@ -1170,26 +1521,26 @@ window.BANK = {
    {
     "t": "2026-11-25T19:28:35.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Jankon Donnerpfeil",
     "amount": 15000
    },
    {
     "t": "2026-11-25T19:28:35.000Z",
     "type": "deposit",
-    "who": "Jankon Donnerpfeil",
+    "who": "",
     "amount": 15000
-   },
-   {
-    "t": "2026-11-25T20:49:52.000Z",
-    "type": "deposit",
-    "who": "Darius Lichtban",
-    "amount": 140000
    },
    {
     "t": "2026-11-25T20:49:52.000Z",
     "type": "deposit",
     "who": "Schnoppers Axtschädel",
     "amount": 200000
+   },
+   {
+    "t": "2026-11-25T20:49:52.000Z",
+    "type": "deposit",
+    "who": "Darius Lichtban",
+    "amount": 140000
    },
    {
     "t": "2026-11-25T21:06:46.000Z",
@@ -1204,9 +1555,9 @@ window.BANK = {
     "amount": 200000
    },
    {
-    "t": "2026-11-25T22:18:49.000Z",
+    "t": "2026-11-25T22:08:01.000Z",
     "type": "deposit",
-    "who": "Shari Vari",
+    "who": "",
     "amount": 60000
    },
    {
@@ -1214,6 +1565,12 @@ window.BANK = {
     "type": "deposit",
     "who": "Ragnor Silbersehne",
     "amount": 5000
+   },
+   {
+    "t": "2026-11-25T22:18:49.000Z",
+    "type": "deposit",
+    "who": "Shari Vari",
+    "amount": 60000
    },
    {
     "t": "2026-11-25T22:19:08.000Z",
@@ -1236,24 +1593,15 @@ window.BANK = {
   ]
  },
  "calendar": {
-  "updated": "2026-11-28T12:21:23.000Z",
-  "events": [
-   {
-    "start": "2026-11-28T19:00",
-    "end": "2000-01-01T00:00",
-    "title": "Blackrock Deeps Run",
-    "kind": "event",
-    "type": 4
-   }
-  ]
+  "updated": "2026-11-29T16:13:35.000Z",
+  "events": []
  },
  "inactive": {
-  "updated": "2026-11-28T12:22:21.000Z",
+  "updated": "2026-11-29T16:14:05.000Z",
   "days": 10,
   "names": [
    "Atronik Bogensehne",
    "Dictator Kimjongbonk",
-   "Dunkelskar Xii",
    "Flathoo Lenßen",
    "Gandal Thegrey",
    "Goreck Lokthar",
@@ -1264,12 +1612,53 @@ window.BANK = {
    "Iseira Ari",
    "Kargoth Kriegsfang",
    "Milky Hots",
+   "Negan Iixx",
+   "Nule Duskwarden",
    "Robert Bobby",
    "Suncho Muncho",
-   "Tala Valkov",
    "Tristan Trollig",
+   "Trolle Knolle",
    "Turok Stormcall",
-   "Wigges Ironfist"
+   "Wigges Ironfist",
+   "Wunaar Kodozahm"
   ]
+ },
+ "stacks": {
+  "929": 5,
+  "2318": 20,
+  "2319": 20,
+  "2592": 20,
+  "3385": 5,
+  "3388": 20,
+  "3745": 20,
+  "3874": 1,
+  "4232": 20,
+  "4241": 1,
+  "4245": 1,
+  "4265": 10,
+  "4412": 1,
+  "4636": 1,
+  "5763": 1,
+  "5774": 1,
+  "6373": 20,
+  "8387": 1,
+  "10051": 1,
+  "10606": 1,
+  "12212": 20,
+  "12216": 20,
+  "17413": 1,
+  "213544": 1,
+  "213545": 1,
+  "248683": 5,
+  "248688": 5,
+  "248689": 5,
+  "248694": 5,
+  "248703": 5,
+  "248706": 5,
+  "249428": 20,
+  "252815": 1,
+  "253978": 1,
+  "255725": 1,
+  "264054": 1
  }
 };
