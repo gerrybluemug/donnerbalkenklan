@@ -32,6 +32,9 @@ window.GUILD_CONFIG = {
     "Ob du gerade erst deine ersten Schritte in Durotar machst oder schon Level 60 erreicht hast: Hier findest du Leute zum Questen, für Dungeons und für alles, was danach kommt.",
   ],
 
+  // Eigene News. "Level 60!"-Meldungen entstehen automatisch, sobald jemand
+  // die Höchststufe erreicht (aus dem Mitgliederverlauf) – nicht hier eintragen.
+  // Angezeigt werden die 8 neuesten.
   news: [
     { date: "2026-11-22", title: "Neue Gilden-Homepage", text: "Unsere Homepage ist online! Die Mitgliederliste wird direkt aus der Armory übernommen." },
     { date: "2026-11-22", title: "Level 60!", text: "Schnoppers Axtschädel hat die Höchststufe erreicht. Glückwunsch!" },

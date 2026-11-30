@@ -196,7 +196,29 @@
     } else $("#schedule-box").remove();
 
     const fmtDate = (d) => new Date(d).toLocaleDateString("de-DE", { day: "2-digit", month: "long", year: "numeric" });
-    $("#news").innerHTML = (C.news || []).map((n) => `<li><time datetime="${esc(n.date)}">${esc(fmtDate(n.date))}</time><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></li>`).join("");
+    // Automatische News: wer laut Verlauf (data/history.js, Feld "m") die
+    // Höchststufe erreicht hat. Wer schon beim ersten Sehen auf Höchststufe war,
+    // bekommt keine. Der Spruch hängt am Tag (wechselt also nicht täglich),
+    // und mehrere am selben Tag bekommen verschiedene.
+    const CHEERS = [
+      "Glückwunsch!", "Lok'tar ogar!", "Die erste Runde Grog geht auf dich!",
+      "Der Klan ist stolz auf dich.", "Jetzt beginnt der Spaß erst richtig.", "Möge dein Donnerbalken niemals brechen.",
+    ];
+    const sameDay = {};
+    const autoNews = H ? Object.entries(H.chars).filter(([, c]) => c.m)
+      .sort((a, b) => a[0].localeCompare(b[0]))
+      .map(([slug, c]) => {
+        const i = (sameDay[c.m] = (sameDay[c.m] ?? -1) + 1);
+        return {
+          date: c.m, title: `Level ${maxLvl}!`,
+          html: `${histName(slug, c)} (${esc(cls(c.c).name)}) hat die Höchststufe erreicht. ${esc(CHEERS[(hashStr(c.m) + i) % CHEERS.length])}`,
+        };
+      }) : [];
+    const manual = (C.news || []).map((n) => ({ ...n, html: esc(n.text) }));
+    $("#news").innerHTML = [...autoNews, ...manual]
+      .sort((a, b) => b.date.localeCompare(a.date))
+      .slice(0, 8)
+      .map((n) => `<li><time datetime="${esc(n.date)}">${esc(fmtDate(n.date))}</time><h4>${esc(n.title)}</h4><p>${n.html}</p></li>`).join("");
 
     if (C.discordUrl) $("#discord-link").href = C.discordUrl;
     else $("#discord-link").remove();
