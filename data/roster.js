@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-11-30T22:52:48.707Z",
+ "updated": "2026-12-01T10:29:45.839Z",
  "maxLevel": 60,
  "members": [
   {
@@ -127,7 +127,7 @@ window.ROSTER = {
    "name": "Azura",
    "surname": "Catsiopeia",
    "slug": "azura-catsiopeia",
-   "level": 56,
+   "level": 57,
    "ilvl": null,
    "race": "WINDSHAPERSKYBORNE",
    "raceName": "Himmelsgeborener der Windformer",
@@ -355,7 +355,7 @@ window.ROSTER = {
    "name": "Bonsai",
    "surname": "Tree",
    "slug": "bonsai-tree",
-   "level": 56,
+   "level": 57,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -595,7 +595,7 @@ window.ROSTER = {
    "name": "Tharvok",
    "surname": "Schwarzlicht",
    "slug": "tharvok-schwarzlicht",
-   "level": 50,
+   "level": 51,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1147,7 +1147,7 @@ window.ROSTER = {
    "name": "Kelantir",
    "surname": "Blutklinge",
    "slug": "kelantir-blutklinge",
-   "level": 38,
+   "level": 39,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1747,7 +1747,7 @@ window.ROSTER = {
    "name": "Bernhard",
    "surname": "Bauer",
    "slug": "bernhard-bauer",
-   "level": 27,
+   "level": 28,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2131,7 +2131,7 @@ window.ROSTER = {
    "name": "Rey",
    "surname": "Dragov",
    "slug": "rey-dragov",
-   "level": 46,
+   "level": 47,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2248,22 +2248,10 @@ window.ROSTER = {
    "gender": "FEMALE"
   },
   {
-   "name": "Rammatsu",
-   "surname": "Takeda",
-   "slug": "rammatsu-takeda",
-   "level": 22,
-   "ilvl": null,
-   "race": "TAUREN",
-   "raceName": "Tauren",
-   "cls": "DRUID",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
    "name": "Elementarnix",
    "surname": "Cownix",
    "slug": "elementarnix-cownix",
-   "level": 22,
+   "level": 23,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -2425,7 +2413,7 @@ window.ROSTER = {
    "raceName": "Himmelsgeborener der Windformer",
    "cls": "WARRIOR",
    "rank": 5,
-   "gender": "MALE"
+   "gender": null
   },
   {
    "name": "Grarok",
@@ -2803,7 +2791,7 @@ window.ROSTER = {
    "name": "Bulletten",
    "surname": "Bulle",
    "slug": "bulletten-bulle",
-   "level": 26,
+   "level": 27,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -3115,13 +3103,13 @@ window.ROSTER = {
    "name": "Schwabbel",
    "surname": "Bauch",
    "slug": "schwabbel-bauch",
-   "level": 37,
+   "level": 38,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
    "cls": "WARRIOR",
    "rank": 5,
-   "gender": null
+   "gender": "MALE"
   },
   {
    "name": "Schmocki",
