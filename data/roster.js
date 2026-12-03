@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-03T21:24:52.375Z",
+ "updated": "2026-12-03T21:59:08.786Z",
  "maxLevel": 60,
  "members": [
   {
@@ -2540,7 +2540,7 @@ window.ROSTER = {
    "surname": "Aderlass",
    "slug": "cinder-aderlass",
    "level": 14,
-   "ilvl": 2,
+   "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
    "cls": "WARLOCK",
