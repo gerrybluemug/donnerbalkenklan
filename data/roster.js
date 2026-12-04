@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-04T10:57:48.161Z",
+ "updated": "2026-12-04T11:26:22.076Z",
  "maxLevel": 60,
  "members": [
   {
