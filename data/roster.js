@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-07T23:06:06.663Z",
+ "updated": "2026-12-08T07:28:07.330Z",
  "maxLevel": 60,
  "members": [
   {
@@ -391,7 +391,7 @@ window.ROSTER = {
    "name": "Schmocki",
    "surname": "Wirbelburch",
    "slug": "schmocki-wirbelburch",
-   "level": 31,
+   "level": 32,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -415,7 +415,7 @@ window.ROSTER = {
    "name": "Herpo",
    "surname": "Thefoul",
    "slug": "herpo-thefoul",
-   "level": 37,
+   "level": 38,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -600,18 +600,6 @@ window.ROSTER = {
    "race": "UNDEAD",
    "raceName": "Untoter",
    "cls": "PALADIN",
-   "rank": 3,
-   "gender": "MALE"
-  },
-  {
-   "name": "Rammgar",
-   "surname": "Takeda",
-   "slug": "rammgar-takeda",
-   "level": 27,
-   "ilvl": null,
-   "race": "TAUREN",
-   "raceName": "Tauren",
-   "cls": "WARRIOR",
    "rank": 3,
    "gender": "MALE"
   },
@@ -1015,7 +1003,7 @@ window.ROSTER = {
    "name": "Dacka",
    "surname": "Dacka",
    "slug": "dacka-dacka",
-   "level": 45,
+   "level": 46,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
@@ -1099,7 +1087,7 @@ window.ROSTER = {
    "name": "Kelantir",
    "surname": "Blutklinge",
    "slug": "kelantir-blutklinge",
-   "level": 39,
+   "level": 40,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1291,7 +1279,7 @@ window.ROSTER = {
    "name": "Bananen",
    "surname": "Baum",
    "slug": "bananen-baum",
-   "level": 27,
+   "level": 28,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
@@ -1543,7 +1531,7 @@ window.ROSTER = {
    "name": "Dudurus",
    "surname": "Todesser",
    "slug": "dudurus-todesser",
-   "level": 27,
+   "level": 29,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -2023,7 +2011,7 @@ window.ROSTER = {
    "name": "Graf",
    "surname": "Lorkberg",
    "slug": "graf-lorkberg",
-   "level": 27,
+   "level": 28,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2179,7 +2167,7 @@ window.ROSTER = {
    "name": "Zik",
    "surname": "Grandeye",
    "slug": "zik-grandeye",
-   "level": 25,
+   "level": 26,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -2923,7 +2911,7 @@ window.ROSTER = {
    "name": "Shizuka",
    "surname": "Haruno",
    "slug": "shizuka-haruno",
-   "level": 27,
+   "level": 28,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -3031,7 +3019,7 @@ window.ROSTER = {
    "name": "Fluid",
    "surname": "Mercy",
    "slug": "fluid-mercy",
-   "level": 49,
+   "level": 50,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -3052,18 +3040,6 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
-   "name": "Sir",
-   "surname": "Gammelblut",
-   "slug": "sir-gammelblut",
-   "level": 25,
-   "ilvl": null,
-   "race": "UNDEAD",
-   "raceName": "Untoter",
-   "cls": "PALADIN",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
    "name": "Nyka",
    "surname": "Dravak",
    "slug": "nyka-dravak",
@@ -3079,7 +3055,7 @@ window.ROSTER = {
    "name": "Bonsai",
    "surname": "Nature",
    "slug": "bonsai-nature",
-   "level": 17,
+   "level": 18,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -3097,7 +3073,7 @@ window.ROSTER = {
    "raceName": "Untoter",
    "cls": "ROGUE",
    "rank": 5,
-   "gender": null
+   "gender": "FEMALE"
   },
   {
    "name": "Sgt",
@@ -3109,7 +3085,7 @@ window.ROSTER = {
    "raceName": "Untoter",
    "cls": "PRIEST",
    "rank": 5,
-   "gender": null
+   "gender": "MALE"
   },
   {
    "name": "Cyprian",
@@ -3127,7 +3103,7 @@ window.ROSTER = {
    "name": "Doktor",
    "surname": "Hasenbein",
    "slug": "doktor-hasenbein",
-   "level": 13,
+   "level": 14,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
