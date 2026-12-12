@@ -1,17 +1,17 @@
 // Automatisch erzeugt von scripts/import-bank.mjs – nicht von Hand bearbeiten.
 window.BANK = {
- "updated": "2026-12-11T23:08:34.659Z",
+ "updated": "2026-12-12T23:05:14.791Z",
  "chars": {
   "Gildenbank": {
-   "updated": "2026-12-11T20:36:22.000Z",
-   "bankUpdated": "2026-12-11T13:34:26.000Z",
+   "updated": "2026-12-12T23:03:54.000Z",
+   "bankUpdated": "2026-12-12T21:18:10.000Z",
    "money": 28263,
    "items": []
   }
  },
  "guild": {
-  "updated": "2026-12-11T20:37:06.000Z",
-  "money": 563002,
+  "updated": "2026-12-12T23:04:54.000Z",
+  "money": 583002,
   "tabs": [
    {
     "name": "Fach 1",
@@ -90,6 +90,24 @@ window.BANK = {
       "atLeast": false
      },
      {
+      "id": 248707,
+      "name": "Abgefangene Kiste: Bauteile des Gesellen",
+      "q": 2,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-12-12T21:18:12.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 10051,
+      "name": "Rote Magiestofftasche",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-12-07T19:03:15.000Z",
+      "atLeast": false
+     },
+     {
       "id": 929,
       "name": "Heiltrank",
       "q": 1,
@@ -156,15 +174,6 @@ window.BANK = {
       "id": 249399,
       "name": "Gekräuselte Flechte",
       "q": 2,
-      "n": 3,
-      "where": "Fach 1",
-      "since": "2026-12-01T22:47:44.000Z",
-      "atLeast": false
-     },
-     {
-      "id": 2452,
-      "name": "Flitzdistel",
-      "q": 1,
       "n": 3,
       "where": "Fach 1",
       "since": "2026-12-01T22:47:44.000Z",
@@ -369,10 +378,37 @@ window.BANK = {
       "atLeast": false
      },
      {
+      "id": 211784,
+      "name": "Schriftrolle: WUBBA WUBBA",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-12-11T13:32:58.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 211853,
+      "name": "Schriftrolle: VOCE WELL",
+      "q": 1,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-12-11T13:32:58.000Z",
+      "atLeast": false
+     },
+     {
+      "id": 3020,
+      "name": "Ausdauernde Kappe",
+      "q": 3,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-12-12T23:04:11.000Z",
+      "atLeast": false
+     },
+     {
       "id": 8173,
       "name": "Dickes Rüstungsset",
       "q": 1,
-      "n": 9,
+      "n": 1,
       "where": "Fach 1",
       "since": "2026-11-30T22:50:38.000Z",
       "atLeast": false
@@ -405,12 +441,12 @@ window.BANK = {
       "atLeast": false
      },
      {
-      "id": 268417,
-      "name": "Auffällige Kräutersamen",
-      "q": 2,
+      "id": 211784,
+      "name": "Schriftrolle: WUBBA WUBBA",
+      "q": 1,
       "n": 1,
       "where": "Fach 1",
-      "since": "2026-12-02T15:41:03.000Z",
+      "since": "2026-12-11T13:32:58.000Z",
       "atLeast": false
      },
      {
@@ -468,21 +504,12 @@ window.BANK = {
       "atLeast": false
      },
      {
-      "id": 211784,
-      "name": "Schriftrolle: WUBBA WUBBA",
-      "q": 1,
+      "id": 268417,
+      "name": "Auffällige Kräutersamen",
+      "q": 2,
       "n": 1,
       "where": "Fach 1",
-      "since": "2026-12-11T13:32:58.000Z",
-      "atLeast": false
-     },
-     {
-      "id": 211853,
-      "name": "Schriftrolle: VOCE WELL",
-      "q": 1,
-      "n": 1,
-      "where": "Fach 1",
-      "since": "2026-12-11T13:32:58.000Z",
+      "since": "2026-12-02T15:41:03.000Z",
       "atLeast": false
      },
      {
@@ -495,30 +522,21 @@ window.BANK = {
       "atLeast": false
      },
      {
+      "id": 17683,
+      "name": "Buch: Gabe der Wildnis II",
+      "q": 3,
+      "n": 1,
+      "where": "Fach 1",
+      "since": "2026-12-12T21:18:12.000Z",
+      "atLeast": false
+     },
+     {
       "id": 19232,
       "name": "Bestien 4",
       "q": 3,
       "n": 1,
       "where": "Fach 1",
       "since": "2026-11-29T20:40:57.000Z",
-      "atLeast": false
-     },
-     {
-      "id": 4637,
-      "name": "Stahlschließkassette",
-      "q": 2,
-      "n": 1,
-      "where": "Fach 1",
-      "since": "2026-12-02T15:41:03.000Z",
-      "atLeast": false
-     },
-     {
-      "id": 4637,
-      "name": "Stahlschließkassette",
-      "q": 2,
-      "n": 1,
-      "where": "Fach 1",
-      "since": "2026-12-02T15:41:03.000Z",
       "atLeast": false
      },
      {
@@ -615,15 +633,6 @@ window.BANK = {
       "id": 11098,
       "name": "Formel: Umhang - Geringer Schattenwiderstand",
       "q": 2,
-      "n": 1,
-      "where": "Fach 1",
-      "since": "2026-12-11T13:32:58.000Z",
-      "atLeast": false
-     },
-     {
-      "id": 211784,
-      "name": "Schriftrolle: WUBBA WUBBA",
-      "q": 1,
       "n": 1,
       "where": "Fach 1",
       "since": "2026-12-11T13:32:58.000Z",
@@ -1408,6 +1417,16 @@ window.BANK = {
    {
     "t": "2026-11-29T16:13:03.000Z",
     "type": "deposit",
+    "who": "",
+    "id": 12212,
+    "name": "Dschungeleintopf",
+    "q": 1,
+    "n": 14,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
     "who": "Murtgal Blackwood",
     "id": 12212,
     "name": "Dschungeleintopf",
@@ -1418,17 +1437,7 @@ window.BANK = {
    {
     "t": "2026-11-29T16:13:03.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 12212,
-    "name": "Dschungeleintopf",
-    "q": 1,
-    "n": 14,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T16:13:03.000Z",
-    "type": "deposit",
-    "who": "",
+    "who": "Murtgal Blackwood",
     "id": 12216,
     "name": "Gewürzter Chilikrebs",
     "q": 1,
@@ -1438,16 +1447,6 @@ window.BANK = {
    {
     "t": "2026-11-29T16:13:03.000Z",
     "type": "deposit",
-    "who": "Murtgal Blackwood",
-    "id": 12212,
-    "name": "Dschungeleintopf",
-    "q": 1,
-    "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T16:13:03.000Z",
-    "type": "deposit",
     "who": "",
     "id": 12212,
     "name": "Dschungeleintopf",
@@ -1459,6 +1458,16 @@ window.BANK = {
     "t": "2026-11-29T16:13:03.000Z",
     "type": "deposit",
     "who": "Murtgal Blackwood",
+    "id": 12212,
+    "name": "Dschungeleintopf",
+    "q": 1,
+    "n": 20,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T16:13:03.000Z",
+    "type": "deposit",
+    "who": "",
     "id": 12216,
     "name": "Gewürzter Chilikrebs",
     "q": 1,
@@ -1481,46 +1490,6 @@ window.BANK = {
     "who": "",
     "id": 4496,
     "name": "Kleiner brauner Beutel",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T18:40:59.000Z",
-    "type": "deposit",
-    "who": "Dacka Dacka",
-    "id": 248692,
-    "name": "Abgefangene Kiste: Erz des Experten",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T18:40:59.000Z",
-    "type": "deposit",
-    "who": "Pinkii Paw",
-    "id": 2304,
-    "name": "Leichtes Rüstungsset",
-    "q": 1,
-    "n": 2,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T18:40:59.000Z",
-    "type": "deposit",
-    "who": "Pinkii Paw",
-    "id": 4496,
-    "name": "Kleiner brauner Beutel",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T18:40:59.000Z",
-    "type": "deposit",
-    "who": "Dacka Dacka",
-    "id": 248685,
-    "name": "Abgefangene Kiste: Kuriositäten des Lehrlings",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -1548,7 +1517,47 @@ window.BANK = {
    {
     "t": "2026-11-29T18:40:59.000Z",
     "type": "deposit",
+    "who": "Pinkii Paw",
+    "id": 2304,
+    "name": "Leichtes Rüstungsset",
+    "q": 1,
+    "n": 2,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Dacka Dacka",
+    "id": 248692,
+    "name": "Abgefangene Kiste: Erz des Experten",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
     "who": "",
+    "id": 4496,
+    "name": "Kleiner brauner Beutel",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Dacka Dacka",
+    "id": 248685,
+    "name": "Abgefangene Kiste: Kuriositäten des Lehrlings",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T18:40:59.000Z",
+    "type": "deposit",
+    "who": "Pinkii Paw",
     "id": 4496,
     "name": "Kleiner brauner Beutel",
     "q": 1,
@@ -1608,26 +1617,6 @@ window.BANK = {
    {
     "t": "2026-11-29T20:50:40.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 248690,
-    "name": "Abgefangene Kiste: Weltliche Kräuter des Experten",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T20:50:40.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 248694,
-    "name": "Abgefangene Kiste: Kuriositäten des Experten",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-29T20:50:40.000Z",
-    "type": "deposit",
     "who": "Dacka Dacka",
     "id": 248694,
     "name": "Abgefangene Kiste: Kuriositäten des Experten",
@@ -1636,6 +1625,26 @@ window.BANK = {
     "tab": "Fach 1"
    },
    {
+    "t": "2026-11-29T20:50:40.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 248690,
+    "name": "Abgefangene Kiste: Weltliche Kräuter des Experten",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-29T20:50:40.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 248694,
+    "name": "Abgefangene Kiste: Kuriositäten des Experten",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
     "t": "2026-11-29T22:50:40.000Z",
     "type": "deposit",
     "who": "",
@@ -1658,7 +1667,7 @@ window.BANK = {
    {
     "t": "2026-11-29T23:50:40.000Z",
     "type": "deposit",
-    "who": "Razer Deathadder",
+    "who": "",
     "id": 2592,
     "name": "Wollstoff",
     "q": 1,
@@ -1668,7 +1677,7 @@ window.BANK = {
    {
     "t": "2026-11-29T23:50:40.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Razer Deathadder",
     "id": 2592,
     "name": "Wollstoff",
     "q": 1,
@@ -1679,6 +1688,26 @@ window.BANK = {
     "t": "2026-11-30T15:50:40.000Z",
     "type": "deposit",
     "who": "",
+    "id": 858,
+    "name": "Geringer Heiltrank",
+    "q": 1,
+    "n": 5,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-30T15:50:40.000Z",
+    "type": "deposit",
+    "who": "Cardo Kroysen",
+    "id": 858,
+    "name": "Geringer Heiltrank",
+    "q": 1,
+    "n": 5,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-11-30T15:50:40.000Z",
+    "type": "deposit",
+    "who": "Cardo Kroysen",
     "id": 248687,
     "name": "Abgefangene Kiste: Erz des Gesellen",
     "q": 1,
@@ -1689,26 +1718,6 @@ window.BANK = {
     "t": "2026-11-30T15:50:40.000Z",
     "type": "deposit",
     "who": "",
-    "id": 858,
-    "name": "Geringer Heiltrank",
-    "q": 1,
-    "n": 5,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-30T15:50:40.000Z",
-    "type": "deposit",
-    "who": "Cardo Kroysen",
-    "id": 858,
-    "name": "Geringer Heiltrank",
-    "q": 1,
-    "n": 5,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-30T15:50:40.000Z",
-    "type": "deposit",
-    "who": "Cardo Kroysen",
     "id": 248687,
     "name": "Abgefangene Kiste: Erz des Gesellen",
     "q": 1,
@@ -1759,9 +1768,9 @@ window.BANK = {
     "t": "2026-11-30T22:47:46.000Z",
     "type": "deposit",
     "who": "",
-    "id": 248710,
-    "name": "Abgefangene Kiste: Bauteile des Experten",
-    "q": 2,
+    "id": 248690,
+    "name": "Abgefangene Kiste: Weltliche Kräuter des Experten",
+    "q": 1,
     "n": 1,
     "tab": "Fach 1"
    },
@@ -1769,16 +1778,6 @@ window.BANK = {
     "t": "2026-11-30T22:47:46.000Z",
     "type": "deposit",
     "who": "",
-    "id": 248690,
-    "name": "Abgefangene Kiste: Weltliche Kräuter des Experten",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-11-30T22:50:40.000Z",
-    "type": "deposit",
-    "who": "Ratcha Tkadera",
     "id": 248710,
     "name": "Abgefangene Kiste: Bauteile des Experten",
     "q": 2,
@@ -1796,6 +1795,16 @@ window.BANK = {
     "tab": "Fach 1"
    },
    {
+    "t": "2026-11-30T22:50:40.000Z",
+    "type": "deposit",
+    "who": "Ratcha Tkadera",
+    "id": 248710,
+    "name": "Abgefangene Kiste: Bauteile des Experten",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
     "t": "2026-12-01T00:47:46.000Z",
     "type": "deposit",
     "who": "Tahanak Federhuf",
@@ -1808,81 +1817,11 @@ window.BANK = {
    {
     "t": "2026-12-01T00:47:46.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 785,
-    "name": "Maguskönigskraut",
-    "q": 1,
-    "n": 9,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T00:47:46.000Z",
-    "type": "deposit",
-    "who": "",
+    "who": "Tahanak Federhuf",
     "id": 3356,
     "name": "Königsblut",
     "q": 1,
     "n": 10,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T00:47:46.000Z",
-    "type": "deposit",
-    "who": "Tahanak Federhuf",
-    "id": 3355,
-    "name": "Wildstahlblume",
-    "q": 1,
-    "n": 4,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T00:47:46.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 3355,
-    "name": "Wildstahlblume",
-    "q": 1,
-    "n": 4,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T00:47:46.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 2453,
-    "name": "Beulengras",
-    "q": 1,
-    "n": 13,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T00:47:46.000Z",
-    "type": "deposit",
-    "who": "Tahanak Federhuf",
-    "id": 2452,
-    "name": "Flitzdistel",
-    "q": 1,
-    "n": 3,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T00:47:46.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 2452,
-    "name": "Flitzdistel",
-    "q": 1,
-    "n": 3,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T00:47:46.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 249399,
-    "name": "Gekräuselte Flechte",
-    "q": 2,
-    "n": 3,
     "tab": "Fach 1"
    },
    {
@@ -1893,16 +1832,6 @@ window.BANK = {
     "name": "Wildstahlblume",
     "q": 1,
     "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T00:47:46.000Z",
-    "type": "deposit",
-    "who": "Tahanak Federhuf",
-    "id": 2453,
-    "name": "Beulengras",
-    "q": 1,
-    "n": 13,
     "tab": "Fach 1"
    },
    {
@@ -1929,10 +1858,90 @@ window.BANK = {
     "t": "2026-12-01T00:47:46.000Z",
     "type": "deposit",
     "who": "Tahanak Federhuf",
+    "id": 2452,
+    "name": "Flitzdistel",
+    "q": 1,
+    "n": 3,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T00:47:46.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 2453,
+    "name": "Beulengras",
+    "q": 1,
+    "n": 13,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T00:47:46.000Z",
+    "type": "deposit",
+    "who": "",
     "id": 3356,
     "name": "Königsblut",
     "q": 1,
     "n": 10,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T00:47:46.000Z",
+    "type": "deposit",
+    "who": "Tahanak Federhuf",
+    "id": 3355,
+    "name": "Wildstahlblume",
+    "q": 1,
+    "n": 4,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T00:47:46.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 2452,
+    "name": "Flitzdistel",
+    "q": 1,
+    "n": 3,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T00:47:46.000Z",
+    "type": "deposit",
+    "who": "Tahanak Federhuf",
+    "id": 2453,
+    "name": "Beulengras",
+    "q": 1,
+    "n": 13,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T00:47:46.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 785,
+    "name": "Maguskönigskraut",
+    "q": 1,
+    "n": 9,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T00:47:46.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 249399,
+    "name": "Gekräuselte Flechte",
+    "q": 2,
+    "n": 3,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T00:47:46.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 3355,
+    "name": "Wildstahlblume",
+    "q": 1,
+    "n": 4,
     "tab": "Fach 1"
    },
    {
@@ -1949,16 +1958,6 @@ window.BANK = {
     "t": "2026-12-01T10:47:46.000Z",
     "type": "deposit",
     "who": "Herpo Thefoul",
-    "id": 4245,
-    "name": "Kleines Seidenpack",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T10:47:46.000Z",
-    "type": "deposit",
-    "who": "",
     "id": 857,
     "name": "Großer roter Sack",
     "q": 1,
@@ -1969,6 +1968,16 @@ window.BANK = {
     "t": "2026-12-01T10:47:46.000Z",
     "type": "deposit",
     "who": "Herpo Thefoul",
+    "id": 4245,
+    "name": "Kleines Seidenpack",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T10:47:46.000Z",
+    "type": "deposit",
+    "who": "",
     "id": 857,
     "name": "Großer roter Sack",
     "q": 1,
@@ -2008,7 +2017,7 @@ window.BANK = {
    {
     "t": "2026-12-01T19:47:46.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Khairos Darkmoore",
     "id": 6355,
     "name": "Stabile verschlossene Truhe",
     "q": 1,
@@ -2018,7 +2027,7 @@ window.BANK = {
    {
     "t": "2026-12-01T19:47:46.000Z",
     "type": "deposit",
-    "who": "Khairos Darkmoore",
+    "who": "",
     "id": 6355,
     "name": "Stabile verschlossene Truhe",
     "q": 1,
@@ -2058,7 +2067,7 @@ window.BANK = {
    {
     "t": "2026-12-01T20:47:46.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Murtgal Blackwood",
     "id": 12216,
     "name": "Gewürzter Chilikrebs",
     "q": 1,
@@ -2068,7 +2077,7 @@ window.BANK = {
    {
     "t": "2026-12-01T20:47:46.000Z",
     "type": "deposit",
-    "who": "Murtgal Blackwood",
+    "who": "",
     "id": 12216,
     "name": "Gewürzter Chilikrebs",
     "q": 1,
@@ -2078,16 +2087,6 @@ window.BANK = {
    {
     "t": "2026-12-01T21:47:46.000Z",
     "type": "deposit",
-    "who": "Devana Emberfang",
-    "id": 8365,
-    "name": "Rohe Mithrilkopfforelle",
-    "q": 1,
-    "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T21:47:46.000Z",
-    "type": "deposit",
     "who": "",
     "id": 8365,
     "name": "Rohe Mithrilkopfforelle",
@@ -2099,6 +2098,26 @@ window.BANK = {
     "t": "2026-12-01T21:47:46.000Z",
     "type": "deposit",
     "who": "Devana Emberfang",
+    "id": 8365,
+    "name": "Rohe Mithrilkopfforelle",
+    "q": 1,
+    "n": 20,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T21:47:46.000Z",
+    "type": "deposit",
+    "who": "Devana Emberfang",
+    "id": 8365,
+    "name": "Rohe Mithrilkopfforelle",
+    "q": 1,
+    "n": 20,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T21:47:46.000Z",
+    "type": "deposit",
+    "who": "",
     "id": 279965,
     "name": "Angelständer",
     "q": 1,
@@ -2108,27 +2127,17 @@ window.BANK = {
    {
     "t": "2026-12-01T21:47:46.000Z",
     "type": "deposit",
+    "who": "",
+    "id": 8365,
+    "name": "Rohe Mithrilkopfforelle",
+    "q": 1,
+    "n": 20,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-01T21:47:46.000Z",
+    "type": "deposit",
     "who": "Devana Emberfang",
-    "id": 8365,
-    "name": "Rohe Mithrilkopfforelle",
-    "q": 1,
-    "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T21:47:46.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 8365,
-    "name": "Rohe Mithrilkopfforelle",
-    "q": 1,
-    "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-01T21:47:46.000Z",
-    "type": "deposit",
-    "who": "",
     "id": 279965,
     "name": "Angelständer",
     "q": 1,
@@ -2158,7 +2167,7 @@ window.BANK = {
    {
     "t": "2026-12-03T22:53:39.000Z",
     "type": "deposit",
-    "who": "Boandlgrama Kerschgeist",
+    "who": "",
     "id": 4637,
     "name": "Stahlschließkassette",
     "q": 2,
@@ -2168,7 +2177,7 @@ window.BANK = {
    {
     "t": "2026-12-03T22:53:39.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Boandlgrama Kerschgeist",
     "id": 4637,
     "name": "Stahlschließkassette",
     "q": 2,
@@ -2178,7 +2187,7 @@ window.BANK = {
    {
     "t": "2026-12-04T18:53:39.000Z",
     "type": "deposit",
-    "who": "Beautiful Berry",
+    "who": "",
     "id": 929,
     "name": "Heiltrank",
     "q": 1,
@@ -2188,7 +2197,7 @@ window.BANK = {
    {
     "t": "2026-12-04T18:53:39.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Beautiful Berry",
     "id": 929,
     "name": "Heiltrank",
     "q": 1,
@@ -2279,20 +2288,20 @@ window.BANK = {
     "t": "2026-12-06T02:04:03.000Z",
     "type": "deposit",
     "who": "Razer Deathadder",
-    "id": 3827,
-    "name": "Manatrank",
+    "id": 4306,
+    "name": "Seidenstoff",
     "q": 1,
-    "n": 1,
+    "n": 20,
     "tab": "Fach 1"
    },
    {
     "t": "2026-12-06T02:04:03.000Z",
     "type": "deposit",
     "who": "Razer Deathadder",
-    "id": 4306,
-    "name": "Seidenstoff",
+    "id": 3827,
+    "name": "Manatrank",
     "q": 1,
-    "n": 20,
+    "n": 1,
     "tab": "Fach 1"
    },
    {
@@ -2309,40 +2318,10 @@ window.BANK = {
     "t": "2026-12-06T16:22:05.000Z",
     "type": "deposit",
     "who": "Schläfer Zelle",
-    "id": 4265,
-    "name": "Schweres Rüstungsset",
-    "q": 1,
-    "n": 2,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-06T16:22:05.000Z",
-    "type": "deposit",
-    "who": "Schläfer Zelle",
     "id": 3371,
     "name": "Leere Phiole",
     "q": 1,
     "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-06T16:22:05.000Z",
-    "type": "deposit",
-    "who": "Schläfer Zelle",
-    "id": 3371,
-    "name": "Leere Phiole",
-    "q": 1,
-    "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-06T16:22:05.000Z",
-    "type": "deposit",
-    "who": "Schläfer Zelle",
-    "id": 3830,
-    "name": "Rezept: Elixier der geringen Seelenstärke",
-    "q": 1,
-    "n": 1,
     "tab": "Fach 1"
    },
    {
@@ -2366,43 +2345,33 @@ window.BANK = {
     "tab": "Fach 1"
    },
    {
-    "t": "2026-12-06T18:22:05.000Z",
+    "t": "2026-12-06T16:22:05.000Z",
     "type": "deposit",
-    "who": "Micu Origin",
-    "id": 248683,
-    "name": "Abgefangene Kiste: Erz des Lehrlings",
+    "who": "Schläfer Zelle",
+    "id": 4265,
+    "name": "Schweres Rüstungsset",
+    "q": 1,
+    "n": 2,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-06T16:22:05.000Z",
+    "type": "deposit",
+    "who": "Schläfer Zelle",
+    "id": 3830,
+    "name": "Rezept: Elixier der geringen Seelenstärke",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
    },
    {
-    "t": "2026-12-06T18:22:05.000Z",
+    "t": "2026-12-06T16:22:05.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 248709,
-    "name": "Abgefangene Kiste: Barren des Experten",
-    "q": 2,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-06T18:22:05.000Z",
-    "type": "deposit",
-    "who": "Micu Origin",
-    "id": 248692,
-    "name": "Abgefangene Kiste: Erz des Experten",
+    "who": "Schläfer Zelle",
+    "id": 3371,
+    "name": "Leere Phiole",
     "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-06T18:22:05.000Z",
-    "type": "deposit",
-    "who": "Micu Origin",
-    "id": 248687,
-    "name": "Abgefangene Kiste: Erz des Gesellen",
-    "q": 1,
-    "n": 1,
+    "n": 20,
     "tab": "Fach 1"
    },
    {
@@ -2412,16 +2381,6 @@ window.BANK = {
     "id": 248709,
     "name": "Abgefangene Kiste: Barren des Experten",
     "q": 2,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-06T18:22:05.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 248687,
-    "name": "Abgefangene Kiste: Erz des Gesellen",
-    "q": 1,
     "n": 1,
     "tab": "Fach 1"
    },
@@ -2442,13 +2401,63 @@ window.BANK = {
     "id": 248683,
     "name": "Abgefangene Kiste: Erz des Lehrlings",
     "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-06T18:22:05.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 248687,
+    "name": "Abgefangene Kiste: Erz des Gesellen",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-06T18:22:05.000Z",
+    "type": "deposit",
+    "who": "Micu Origin",
+    "id": 248687,
+    "name": "Abgefangene Kiste: Erz des Gesellen",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-06T18:22:05.000Z",
+    "type": "deposit",
+    "who": "Micu Origin",
+    "id": 248683,
+    "name": "Abgefangene Kiste: Erz des Lehrlings",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-06T18:22:05.000Z",
+    "type": "deposit",
+    "who": "Micu Origin",
+    "id": 248692,
+    "name": "Abgefangene Kiste: Erz des Experten",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-06T18:22:05.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 248709,
+    "name": "Abgefangene Kiste: Barren des Experten",
+    "q": 2,
     "n": 1,
     "tab": "Fach 1"
    },
    {
     "t": "2026-12-06T21:22:05.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Azmodan Banespit",
     "id": 4634,
     "name": "Eisenschließkassette",
     "q": 2,
@@ -2458,7 +2467,7 @@ window.BANK = {
    {
     "t": "2026-12-06T21:22:05.000Z",
     "type": "deposit",
-    "who": "Azmodan Banespit",
+    "who": "",
     "id": 4634,
     "name": "Eisenschließkassette",
     "q": 2,
@@ -2699,18 +2708,18 @@ window.BANK = {
     "t": "2026-12-07T14:03:17.000Z",
     "type": "deposit",
     "who": "",
-    "id": 248682,
-    "name": "Abgefangene Kiste: Kräuter des Lehrlings",
+    "id": 248692,
+    "name": "Abgefangene Kiste: Erz des Experten",
     "q": 1,
-    "n": 2,
+    "n": 1,
     "tab": "Fach 1"
    },
    {
     "t": "2026-12-07T14:03:17.000Z",
     "type": "deposit",
     "who": "",
-    "id": 248692,
-    "name": "Abgefangene Kiste: Erz des Experten",
+    "id": 248683,
+    "name": "Abgefangene Kiste: Erz des Lehrlings",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -2749,16 +2758,16 @@ window.BANK = {
     "t": "2026-12-07T14:03:17.000Z",
     "type": "deposit",
     "who": "",
-    "id": 248683,
-    "name": "Abgefangene Kiste: Erz des Lehrlings",
+    "id": 248682,
+    "name": "Abgefangene Kiste: Kräuter des Lehrlings",
     "q": 1,
-    "n": 1,
+    "n": 2,
     "tab": "Fach 1"
    },
    {
     "t": "2026-12-07T16:03:17.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Xari Wildblood",
     "id": 7069,
     "name": "Elementarluft",
     "q": 1,
@@ -2768,7 +2777,7 @@ window.BANK = {
    {
     "t": "2026-12-07T16:03:17.000Z",
     "type": "deposit",
-    "who": "Xari Wildblood",
+    "who": "",
     "id": 7069,
     "name": "Elementarluft",
     "q": 1,
@@ -2819,8 +2828,8 @@ window.BANK = {
     "t": "2026-12-08T08:14:49.000Z",
     "type": "deposit",
     "who": "Misella Blutschwinge",
-    "id": 1210,
-    "name": "Schattenedelstein",
+    "id": 1705,
+    "name": "Geringer Mondstein",
     "q": 2,
     "n": 1,
     "tab": "Fach 1"
@@ -2829,8 +2838,8 @@ window.BANK = {
     "t": "2026-12-08T08:14:49.000Z",
     "type": "deposit",
     "who": "Misella Blutschwinge",
-    "id": 1705,
-    "name": "Geringer Mondstein",
+    "id": 1210,
+    "name": "Schattenedelstein",
     "q": 2,
     "n": 1,
     "tab": "Fach 1"
@@ -2859,10 +2868,10 @@ window.BANK = {
     "t": "2026-12-08T23:14:49.000Z",
     "type": "deposit",
     "who": "",
-    "id": 4306,
-    "name": "Seidenstoff",
+    "id": 213544,
+    "name": "Schriftrolle: TOPAZ YORAK",
     "q": 1,
-    "n": 20,
+    "n": 1,
     "tab": "Fach 1"
    },
    {
@@ -2889,10 +2898,10 @@ window.BANK = {
     "t": "2026-12-08T23:14:49.000Z",
     "type": "deposit",
     "who": "",
-    "id": 213544,
-    "name": "Schriftrolle: TOPAZ YORAK",
+    "id": 4306,
+    "name": "Seidenstoff",
     "q": 1,
-    "n": 1,
+    "n": 20,
     "tab": "Fach 1"
    },
    {
@@ -2909,9 +2918,9 @@ window.BANK = {
     "t": "2026-12-09T18:32:40.000Z",
     "type": "deposit",
     "who": "Dacka Dacka",
-    "id": 248692,
-    "name": "Abgefangene Kiste: Erz des Experten",
-    "q": 1,
+    "id": 248710,
+    "name": "Abgefangene Kiste: Bauteile des Experten",
+    "q": 2,
     "n": 1,
     "tab": "Fach 1"
    },
@@ -2919,9 +2928,9 @@ window.BANK = {
     "t": "2026-12-09T18:32:40.000Z",
     "type": "deposit",
     "who": "Dacka Dacka",
-    "id": 248710,
-    "name": "Abgefangene Kiste: Bauteile des Experten",
-    "q": 2,
+    "id": 248692,
+    "name": "Abgefangene Kiste: Erz des Experten",
+    "q": 1,
     "n": 1,
     "tab": "Fach 1"
    },
@@ -2989,8 +2998,8 @@ window.BANK = {
     "t": "2026-12-09T23:07:45.000Z",
     "type": "deposit",
     "who": "Gildenbank Donnerbalken",
-    "id": 4245,
-    "name": "Kleines Seidenpack",
+    "id": 804,
+    "name": "Großer blauer Sack",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -2999,8 +3008,8 @@ window.BANK = {
     "t": "2026-12-09T23:07:45.000Z",
     "type": "deposit",
     "who": "Gildenbank Donnerbalken",
-    "id": 804,
-    "name": "Großer blauer Sack",
+    "id": 4245,
+    "name": "Kleines Seidenpack",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -3029,6 +3038,16 @@ window.BANK = {
     "t": "2026-12-10T21:33:00.000Z",
     "type": "deposit",
     "who": "",
+    "id": 4306,
+    "name": "Seidenstoff",
+    "q": 1,
+    "n": 20,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-10T21:33:00.000Z",
+    "type": "deposit",
+    "who": "",
     "id": 4417,
     "name": "Bauplan: Große Zephyriumladung",
     "q": 2,
@@ -3038,7 +3057,7 @@ window.BANK = {
    {
     "t": "2026-12-10T21:33:00.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Razer Deathadder",
     "id": 4306,
     "name": "Seidenstoff",
     "q": 1,
@@ -3076,23 +3095,13 @@ window.BANK = {
     "tab": "Fach 1"
    },
    {
-    "t": "2026-12-10T21:33:00.000Z",
+    "t": "2026-12-10T23:33:00.000Z",
     "type": "deposit",
-    "who": "Razer Deathadder",
+    "who": "",
     "id": 4306,
     "name": "Seidenstoff",
     "q": 1,
     "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-10T23:33:00.000Z",
-    "type": "deposit",
-    "who": "Razer Deathadder",
-    "id": 255727,
-    "name": "Handbuch: Überragende Schlammpackung",
-    "q": 2,
-    "n": 1,
     "tab": "Fach 1"
    },
    {
@@ -3118,20 +3127,10 @@ window.BANK = {
    {
     "t": "2026-12-10T23:33:00.000Z",
     "type": "deposit",
-    "who": "",
-    "id": 4306,
-    "name": "Seidenstoff",
-    "q": 1,
-    "n": 20,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-11T11:53:19.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 211780,
-    "name": "Schriftrolle: KWYJIBO",
-    "q": 1,
+    "who": "Razer Deathadder",
+    "id": 255727,
+    "name": "Handbuch: Überragende Schlammpackung",
+    "q": 2,
     "n": 1,
     "tab": "Fach 1"
    },
@@ -3149,8 +3148,28 @@ window.BANK = {
     "t": "2026-12-11T11:53:19.000Z",
     "type": "deposit",
     "who": "",
-    "id": 211780,
-    "name": "Schriftrolle: KWYJIBO",
+    "id": 211853,
+    "name": "Schriftrolle: VOCE WELL",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T11:53:19.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 211784,
+    "name": "Schriftrolle: WUBBA WUBBA",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T11:53:19.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 211786,
+    "name": "Schriftrolle: CHAP BALK WELLES",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -3169,26 +3188,6 @@ window.BANK = {
     "t": "2026-12-11T11:53:19.000Z",
     "type": "deposit",
     "who": "",
-    "id": 211786,
-    "name": "Schriftrolle: CHAP BALK WELLES",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-11T11:53:19.000Z",
-    "type": "deposit",
-    "who": "",
-    "id": 211784,
-    "name": "Schriftrolle: WUBBA WUBBA",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-11T11:53:19.000Z",
-    "type": "deposit",
-    "who": "",
     "id": 11098,
     "name": "Formel: Umhang - Geringer Schattenwiderstand",
     "q": 2,
@@ -3199,8 +3198,18 @@ window.BANK = {
     "t": "2026-12-11T11:53:19.000Z",
     "type": "deposit",
     "who": "",
-    "id": 211853,
-    "name": "Schriftrolle: VOCE WELL",
+    "id": 211780,
+    "name": "Schriftrolle: KWYJIBO",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T11:53:19.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 211780,
+    "name": "Schriftrolle: KWYJIBO",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -3219,48 +3228,8 @@ window.BANK = {
     "t": "2026-12-11T12:33:00.000Z",
     "type": "deposit",
     "who": "Boojongo Xll",
-    "id": 211780,
-    "name": "Schriftrolle: KWYJIBO",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-11T12:33:00.000Z",
-    "type": "deposit",
-    "who": "Boojongo Xll",
-    "id": 211786,
-    "name": "Schriftrolle: CHAP BALK WELLES",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-11T12:33:00.000Z",
-    "type": "deposit",
-    "who": "Boojongo Xll",
-    "id": 211780,
-    "name": "Schriftrolle: KWYJIBO",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-11T12:33:00.000Z",
-    "type": "deposit",
-    "who": "Boojongo Xll",
     "id": 211784,
     "name": "Schriftrolle: WUBBA WUBBA",
-    "q": 1,
-    "n": 1,
-    "tab": "Fach 1"
-   },
-   {
-    "t": "2026-12-11T12:33:00.000Z",
-    "type": "deposit",
-    "who": "Boojongo Xll",
-    "id": 211786,
-    "name": "Schriftrolle: CHAP BALK WELLES",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -3289,8 +3258,8 @@ window.BANK = {
     "t": "2026-12-11T12:33:00.000Z",
     "type": "deposit",
     "who": "Boojongo Xll",
-    "id": 211853,
-    "name": "Schriftrolle: VOCE WELL",
+    "id": 211786,
+    "name": "Schriftrolle: CHAP BALK WELLES",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -3302,6 +3271,46 @@ window.BANK = {
     "id": 11098,
     "name": "Formel: Umhang - Geringer Schattenwiderstand",
     "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T12:33:00.000Z",
+    "type": "deposit",
+    "who": "Boojongo Xll",
+    "id": 211786,
+    "name": "Schriftrolle: CHAP BALK WELLES",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T12:33:00.000Z",
+    "type": "deposit",
+    "who": "Boojongo Xll",
+    "id": 211780,
+    "name": "Schriftrolle: KWYJIBO",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T12:33:00.000Z",
+    "type": "deposit",
+    "who": "Boojongo Xll",
+    "id": 211780,
+    "name": "Schriftrolle: KWYJIBO",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T12:33:00.000Z",
+    "type": "deposit",
+    "who": "Boojongo Xll",
+    "id": 211853,
+    "name": "Schriftrolle: VOCE WELL",
+    "q": 1,
     "n": 1,
     "tab": "Fach 1"
    },
@@ -3321,6 +3330,56 @@ window.BANK = {
     "who": "",
     "id": 211784,
     "name": "Schriftrolle: WUBBA WUBBA",
+    "q": 1,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T23:18:14.000Z",
+    "type": "deposit",
+    "who": "Boojongo Xll",
+    "id": 248707,
+    "name": "Abgefangene Kiste: Bauteile des Gesellen",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-11T23:18:14.000Z",
+    "type": "deposit",
+    "who": "",
+    "id": 248707,
+    "name": "Abgefangene Kiste: Bauteile des Gesellen",
+    "q": 2,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-12T09:18:14.000Z",
+    "type": "deposit",
+    "who": "Napayne Zedi",
+    "id": 17683,
+    "name": "Buch: Gabe der Wildnis II",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-12T23:04:12.000Z",
+    "type": "deposit",
+    "who": "Boojongo Xll",
+    "id": 3020,
+    "name": "Ausdauernde Kappe",
+    "q": 3,
+    "n": 1,
+    "tab": "Fach 1"
+   },
+   {
+    "t": "2026-12-12T23:04:12.000Z",
+    "type": "deposit",
+    "who": "Egwen Alvere",
+    "id": 10051,
+    "name": "Rote Magiestofftasche",
     "q": 1,
     "n": 1,
     "tab": "Fach 1"
@@ -3378,8 +3437,8 @@ window.BANK = {
    {
     "t": "2026-11-13T21:02:06.000Z",
     "type": "deposit",
-    "who": "Aus Noxar",
-    "amount": 5000
+    "who": "Tente Deville",
+    "amount": 20000
    },
    {
     "t": "2026-11-13T21:02:06.000Z",
@@ -3390,8 +3449,8 @@ window.BANK = {
    {
     "t": "2026-11-13T21:02:06.000Z",
     "type": "deposit",
-    "who": "Tente Deville",
-    "amount": 20000
+    "who": "Aus Noxar",
+    "amount": 5000
    },
    {
     "t": "2026-11-13T21:04:40.000Z",
@@ -3684,13 +3743,13 @@ window.BANK = {
    {
     "t": "2026-11-25T11:28:35.000Z",
     "type": "deposit",
-    "who": "Kalter Wind",
+    "who": "",
     "amount": 5000
    },
    {
     "t": "2026-11-25T11:28:35.000Z",
     "type": "deposit",
-    "who": "",
+    "who": "Kalter Wind",
     "amount": 5000
    },
    {
@@ -3708,14 +3767,14 @@ window.BANK = {
    {
     "t": "2026-11-25T20:49:52.000Z",
     "type": "deposit",
-    "who": "Darius Lichtban",
-    "amount": 140000
+    "who": "Schnoppers Axtschädel",
+    "amount": 200000
    },
    {
     "t": "2026-11-25T20:49:52.000Z",
     "type": "deposit",
-    "who": "Schnoppers Axtschädel",
-    "amount": 200000
+    "who": "Darius Lichtban",
+    "amount": 140000
    },
    {
     "t": "2026-11-25T21:06:46.000Z",
@@ -3787,13 +3846,13 @@ window.BANK = {
     "t": "2026-12-05T00:56:24.000Z",
     "type": "deposit",
     "who": "Shizuka Haruno",
-    "amount": 2
+    "amount": 2500
    },
    {
     "t": "2026-12-05T00:56:24.000Z",
     "type": "deposit",
     "who": "Shizuka Haruno",
-    "amount": 2500
+    "amount": 2
    },
    {
     "t": "2026-12-05T08:56:23.000Z",
@@ -3860,19 +3919,30 @@ window.BANK = {
     "type": "deposit",
     "who": "",
     "amount": 10000
+   },
+   {
+    "t": "2026-12-12T14:18:14.000Z",
+    "type": "deposit",
+    "who": "",
+    "amount": 10000
+   },
+   {
+    "t": "2026-12-12T14:18:14.000Z",
+    "type": "deposit",
+    "who": "Ratcha Tkadera",
+    "amount": 10000
+   },
+   {
+    "t": "2026-12-12T21:18:14.000Z",
+    "type": "deposit",
+    "who": "Rhainer Wein",
+    "amount": 10000
    }
   ]
  },
  "calendar": {
-  "updated": "2026-12-11T22:27:10.000Z",
+  "updated": "2026-12-12T23:03:54.000Z",
   "events": [
-   {
-    "start": "2026-12-12T21:00",
-    "end": null,
-    "title": "Uldaman",
-    "kind": "event",
-    "type": 4
-   },
    {
     "start": "2026-12-19T20:00",
     "end": null,
@@ -3883,11 +3953,10 @@ window.BANK = {
   ]
  },
  "inactive": {
-  "updated": "2026-12-11T22:55:05.000Z",
+  "updated": "2026-12-12T23:05:03.000Z",
   "days": 10,
   "names": [
    "Arkosh Tarzah",
-   "Bebo Jarodin",
    "Bolo Panki",
    "Calu Cula",
    "Darius Lichtban",
@@ -3898,11 +3967,10 @@ window.BANK = {
    "Eqqaria Avadakedavra",
    "Flathoo Lenßen",
    "Georc Zornig",
-   "Glamorous Gerry",
    "Grinder Shadowdust",
    "Hawkeye Bluttrunk",
    "Hopfengeist Donnersturm",
-   "Kaelen Stormcrow",
+   "Jankon Isegrim",
    "Kontrolleur Karl",
    "Korgash Sturmbrüller",
    "Lilian Leatherface",
@@ -3941,6 +4009,7 @@ window.BANK = {
   "2452": 20,
   "2453": 20,
   "2592": 20,
+  "3020": 1,
   "3355": 20,
   "3356": 20,
   "3371": 20,
@@ -3980,6 +4049,7 @@ window.BANK = {
   "12212": 20,
   "12216": 20,
   "17413": 1,
+  "17683": 1,
   "19232": 1,
   "211780": 1,
   "211784": 1,
@@ -4003,6 +4073,7 @@ window.BANK = {
   "248697": 5,
   "248703": 5,
   "248706": 5,
+  "248707": 5,
   "248709": 5,
   "248710": 5,
   "248713": 5,
