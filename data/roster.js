@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-12T19:45:22.764Z",
+ "updated": "2026-12-12T23:05:27.445Z",
  "maxLevel": 60,
  "members": [
   {
@@ -1904,7 +1904,7 @@ window.ROSTER = {
    "surname": "Stormcrow",
    "slug": "kaelen-stormcrow",
    "level": 21,
-   "ilvl": 9,
+   "ilvl": null,
    "race": "WINDSHAPERSKYBORNE",
    "raceName": "Himmelsgeborener der Windformer",
    "cls": "HUNTER",
