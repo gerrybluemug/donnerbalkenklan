@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-16T00:28:36.309Z",
+ "updated": "2026-12-16T09:43:38.329Z",
  "maxLevel": 60,
  "members": [
   {
@@ -192,18 +192,6 @@ window.ROSTER = {
    "race": "TAUREN",
    "raceName": "Tauren",
    "cls": "DRUID",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Baba",
-   "surname": "Jagás",
-   "slug": "baba-jagás",
-   "level": 15,
-   "ilvl": null,
-   "race": "TROLL",
-   "raceName": "Troll",
-   "cls": "WARLOCK",
    "rank": 5,
    "gender": "MALE"
   },
@@ -412,10 +400,22 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
+   "name": "Dabagga",
+   "surname": "Grosa",
+   "slug": "dabagga-grosa",
+   "level": 45,
+   "ilvl": null,
+   "race": "TAUREN",
+   "raceName": "Tauren",
+   "cls": "DRUID",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
    "name": "Wunaar",
    "surname": "Kodozahm",
    "slug": "wunaar-kodozahm",
-   "level": 45,
+   "level": 46,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -1627,7 +1627,7 @@ window.ROSTER = {
    "name": "Ghaurik",
    "surname": "Souleater",
    "slug": "ghaurik-souleater",
-   "level": 30,
+   "level": 31,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1711,7 +1711,7 @@ window.ROSTER = {
    "name": "Kalter",
    "surname": "Wind",
    "slug": "kalter-wind",
-   "level": 41,
+   "level": 42,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
@@ -2599,7 +2599,7 @@ window.ROSTER = {
    "name": "Jule",
    "surname": "Knochen",
    "slug": "jule-knochen",
-   "level": 18,
+   "level": 19,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2899,7 +2899,7 @@ window.ROSTER = {
    "name": "Shizuka",
    "surname": "Haruno",
    "slug": "shizuka-haruno",
-   "level": 31,
+   "level": 32,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2935,7 +2935,7 @@ window.ROSTER = {
    "name": "Schläfer",
    "surname": "Zelle",
    "slug": "schläfer-zelle",
-   "level": 43,
+   "level": 44,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
@@ -3028,6 +3028,18 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
+   "name": "Xatanis",
+   "surname": "Pendragon",
+   "slug": "xatanis-pendragon",
+   "level": 10,
+   "ilvl": null,
+   "race": "UNDEAD",
+   "raceName": "Untoter",
+   "cls": "WARLOCK",
+   "rank": 5,
+   "gender": "FEMALE"
+  },
+  {
    "name": "Aurora",
    "surname": "Raya",
    "slug": "aurora-raya",
@@ -3060,30 +3072,6 @@ window.ROSTER = {
    "race": "UNDEAD",
    "raceName": "Untoter",
    "cls": "PRIEST",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Xatanis",
-   "surname": "Pendragon",
-   "slug": "xatanis-pendragon",
-   "level": 10,
-   "ilvl": null,
-   "race": "UNDEAD",
-   "raceName": "Untoter",
-   "cls": "WARLOCK",
-   "rank": 5,
-   "gender": "FEMALE"
-  },
-  {
-   "name": "Dabagga",
-   "surname": "Grosa",
-   "slug": "dabagga-grosa",
-   "level": 45,
-   "ilvl": null,
-   "race": "TAUREN",
-   "raceName": "Tauren",
-   "cls": "DRUID",
    "rank": 5,
    "gender": "MALE"
   }
