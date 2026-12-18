@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-18T01:57:10.783Z",
+ "updated": "2026-12-18T10:37:44.935Z",
  "maxLevel": 60,
  "members": [
   {
@@ -1051,7 +1051,7 @@ window.ROSTER = {
    "name": "Blawan",
    "surname": "Stickwood",
    "slug": "blawan-stickwood",
-   "level": 44,
+   "level": 45,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1927,7 +1927,7 @@ window.ROSTER = {
    "name": "Goran",
    "surname": "Blutschrei",
    "slug": "goran-blutschrei",
-   "level": 45,
+   "level": 46,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -2251,7 +2251,7 @@ window.ROSTER = {
    "name": "Speed",
    "surname": "Hammel",
    "slug": "speed-hammel",
-   "level": 47,
+   "level": 48,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
@@ -2839,7 +2839,7 @@ window.ROSTER = {
    "name": "Shizuka",
    "surname": "Haruno",
    "slug": "shizuka-haruno",
-   "level": 33,
+   "level": 34,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
