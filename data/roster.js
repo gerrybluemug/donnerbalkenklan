@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-19T01:04:01.744Z",
+ "updated": "2026-12-19T01:54:25.515Z",
  "maxLevel": 60,
  "members": [
   {
@@ -1381,7 +1381,7 @@ window.ROSTER = {
    "raceName": "Troll",
    "cls": "ROGUE",
    "rank": 3,
-   "gender": "MALE"
+   "gender": null
   },
   {
    "name": "Alinerys",
