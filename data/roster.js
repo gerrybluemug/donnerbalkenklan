@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-20T00:35:34.568Z",
+ "updated": "2026-12-20T01:41:25.804Z",
  "maxLevel": 60,
  "members": [
   {
@@ -2389,7 +2389,7 @@ window.ROSTER = {
    "raceName": "Untoter",
    "cls": "PALADIN",
    "rank": 5,
-   "gender": "FEMALE"
+   "gender": "MALE"
   },
   {
    "name": "Kurgan",
