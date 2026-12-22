@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-22T03:41:35.301Z",
+ "updated": "2026-12-22T11:43:46.574Z",
  "maxLevel": 60,
  "members": [
   {
@@ -907,7 +907,7 @@ window.ROSTER = {
    "name": "Doktor",
    "surname": "Hasenbein",
    "slug": "doktor-hasenbein",
-   "level": 37,
+   "level": 38,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -1411,7 +1411,7 @@ window.ROSTER = {
    "name": "Alinerys",
    "surname": "Dartharyn",
    "slug": "alinerys-dartharyn",
-   "level": 51,
+   "level": 52,
    "ilvl": null,
    "race": "WINDSHAPERSKYBORNE",
    "raceName": "Himmelsgeborener der Windformer",
@@ -3086,6 +3086,18 @@ window.ROSTER = {
    "cls": "WARRIOR",
    "rank": 5,
    "gender": "MALE"
+  },
+  {
+   "name": "Moder",
+   "surname": "Rick",
+   "slug": "moder-rick",
+   "level": 6,
+   "ilvl": null,
+   "race": "UNDEAD",
+   "raceName": "Untoter",
+   "cls": "WARLOCK",
+   "rank": 5,
+   "gender": null
   }
  ]
 };
