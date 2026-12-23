@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-23T03:06:22.308Z",
+ "updated": "2026-12-23T11:35:12.762Z",
  "maxLevel": 60,
  "members": [
   {
@@ -511,7 +511,7 @@ window.ROSTER = {
    "name": "Hak",
    "surname": "Rachengammel",
    "slug": "hak-rachengammel",
-   "level": 42,
+   "level": 43,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -553,18 +553,6 @@ window.ROSTER = {
    "raceName": "Untoter",
    "cls": "PALADIN",
    "rank": 3,
-   "gender": "MALE"
-  },
-  {
-   "name": "Protect",
-   "surname": "Dark",
-   "slug": "protect-dark",
-   "level": 29,
-   "ilvl": null,
-   "race": "TAUREN",
-   "raceName": "Tauren",
-   "cls": "WARRIOR",
-   "rank": 5,
    "gender": "MALE"
   },
   {
@@ -835,7 +823,7 @@ window.ROSTER = {
    "name": "Ketheric",
    "surname": "Morgul",
    "slug": "ketheric-morgul",
-   "level": 48,
+   "level": 49,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -871,7 +859,7 @@ window.ROSTER = {
    "name": "Doktor",
    "surname": "Hasenbein",
    "slug": "doktor-hasenbein",
-   "level": 39,
+   "level": 40,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -1063,7 +1051,7 @@ window.ROSTER = {
    "name": "Press",
    "surname": "Wurst",
    "slug": "press-wurst",
-   "level": 31,
+   "level": 32,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1082,6 +1070,18 @@ window.ROSTER = {
    "cls": "DRUID",
    "rank": 3,
    "gender": "MALE"
+  },
+  {
+   "name": "Moder",
+   "surname": "Rick",
+   "slug": "moder-rick",
+   "level": 11,
+   "ilvl": null,
+   "race": "UNDEAD",
+   "raceName": "Untoter",
+   "cls": "WARLOCK",
+   "rank": 5,
+   "gender": "FEMALE"
   },
   {
    "name": "Schwabbel",
@@ -1183,7 +1183,7 @@ window.ROSTER = {
    "name": "Harry",
    "surname": "Kolter",
    "slug": "harry-kolter",
-   "level": 30,
+   "level": 31,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
@@ -1879,7 +1879,7 @@ window.ROSTER = {
    "name": "Graf",
    "surname": "Lorkberg",
    "slug": "graf-lorkberg",
-   "level": 38,
+   "level": 39,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2536,6 +2536,18 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
+   "name": "Emeins",
+   "surname": "Abrams",
+   "slug": "emeins-abrams",
+   "level": 36,
+   "ilvl": null,
+   "race": "ORC",
+   "raceName": "Orc",
+   "cls": "WARRIOR",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
    "name": "Beelze",
    "surname": "Schlumpf",
    "slug": "beelze-schlumpf",
@@ -2563,7 +2575,7 @@ window.ROSTER = {
    "name": "Beef",
    "surname": "Jerkyx",
    "slug": "beef-jerkyx",
-   "level": 31,
+   "level": 32,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -2611,7 +2623,7 @@ window.ROSTER = {
    "name": "Muki",
    "surname": "Man",
    "slug": "muki-man",
-   "level": 38,
+   "level": 39,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -2719,7 +2731,7 @@ window.ROSTER = {
    "name": "Shizuka",
    "surname": "Haruno",
    "slug": "shizuka-haruno",
-   "level": 38,
+   "level": 39,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2980,40 +2992,28 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
-   "name": "Emeins",
-   "surname": "Abrams",
-   "slug": "emeins-abrams",
-   "level": 36,
-   "ilvl": null,
-   "race": "ORC",
-   "raceName": "Orc",
-   "cls": "WARRIOR",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Moder",
-   "surname": "Rick",
-   "slug": "moder-rick",
-   "level": 8,
-   "ilvl": null,
-   "race": "UNDEAD",
-   "raceName": "Untoter",
-   "cls": "WARLOCK",
-   "rank": 5,
-   "gender": null
-  },
-  {
    "name": "Geraldt",
    "surname": "Rivia",
    "slug": "geraldt-rivia",
-   "level": 7,
+   "level": 11,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
    "cls": "PALADIN",
    "rank": 5,
    "gender": null
+  },
+  {
+   "name": "Gunnie",
+   "surname": "Hexxerlein",
+   "slug": "gunnie-hexxerlein",
+   "level": 27,
+   "ilvl": null,
+   "race": "ORC",
+   "raceName": "Orc",
+   "cls": "WARLOCK",
+   "rank": 5,
+   "gender": "MALE"
   }
  ]
 };
