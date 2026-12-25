@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-25T02:54:37.402Z",
+ "updated": "2026-12-25T11:37:00.349Z",
  "maxLevel": 60,
  "members": [
   {
@@ -1891,7 +1891,7 @@ window.ROSTER = {
    "name": "Mosi",
    "surname": "Lii",
    "slug": "mosi-lii",
-   "level": 52,
+   "level": 53,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1963,7 +1963,7 @@ window.ROSTER = {
    "name": "Najah",
    "surname": "Narkosi",
    "slug": "najah-narkosi",
-   "level": 42,
+   "level": 43,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -2539,7 +2539,7 @@ window.ROSTER = {
    "name": "Emeins",
    "surname": "Abrams",
    "slug": "emeins-abrams",
-   "level": 36,
+   "level": 37,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -2983,7 +2983,7 @@ window.ROSTER = {
    "name": "Ludwig",
    "surname": "Panzer",
    "slug": "ludwig-panzer",
-   "level": 13,
+   "level": 14,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -3055,7 +3055,7 @@ window.ROSTER = {
    "name": "Rush",
    "surname": "Eisenschädel",
    "slug": "rush-eisenschädel",
-   "level": 13,
+   "level": 14,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
