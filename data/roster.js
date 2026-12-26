@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-26T02:46:22.518Z",
+ "updated": "2026-12-26T07:23:55.010Z",
  "maxLevel": 60,
  "members": [
   {
@@ -1579,7 +1579,7 @@ window.ROSTER = {
    "name": "Boojongo",
    "surname": "Xll",
    "slug": "boojongo-xll",
-   "level": 37,
+   "level": 38,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -1963,7 +1963,7 @@ window.ROSTER = {
    "name": "Najah",
    "surname": "Narkosi",
    "slug": "najah-narkosi",
-   "level": 43,
+   "level": 44,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
