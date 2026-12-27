@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-27T02:16:17.600Z",
+ "updated": "2026-12-27T11:13:50.367Z",
  "maxLevel": 60,
  "members": [
   {
@@ -196,6 +196,18 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
+   "name": "Vexala",
+   "surname": "Gruftlicht",
+   "slug": "vexala-gruftlicht",
+   "level": 25,
+   "ilvl": null,
+   "race": "UNDEAD",
+   "raceName": "Untoter",
+   "cls": "PALADIN",
+   "rank": 5,
+   "gender": "FEMALE"
+  },
+  {
    "name": "Fenrir",
    "surname": "Wolfshauer",
    "slug": "fenrir-wolfshauer",
@@ -223,7 +235,7 @@ window.ROSTER = {
    "name": "Bullk",
    "surname": "Og",
    "slug": "bullk-og",
-   "level": 55,
+   "level": 56,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -554,6 +566,18 @@ window.ROSTER = {
    "cls": "PALADIN",
    "rank": 3,
    "gender": "MALE"
+  },
+  {
+   "name": "Wurrzag",
+   "surname": "Weirdwaagh",
+   "slug": "wurrzag-weirdwaagh",
+   "level": 9,
+   "ilvl": null,
+   "race": "ORC",
+   "raceName": "Orc",
+   "cls": "SHAMAN",
+   "rank": 5,
+   "gender": null
   },
   {
    "name": "Anne",
@@ -1039,7 +1063,7 @@ window.ROSTER = {
    "name": "Schnucki",
    "surname": "Dino",
    "slug": "schnucki-dino",
-   "level": 50,
+   "level": 51,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
@@ -1171,7 +1195,7 @@ window.ROSTER = {
    "name": "Sadaukar",
    "surname": "Blitzbob",
    "slug": "sadaukar-blitzbob",
-   "level": 45,
+   "level": 46,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1720,6 +1744,18 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
+   "name": "Oswald",
+   "surname": "Kaputtnig",
+   "slug": "oswald-kaputtnig",
+   "level": 53,
+   "ilvl": null,
+   "race": "UNDEAD",
+   "raceName": "Untoter",
+   "cls": "PRIEST",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
    "name": "Harry",
    "surname": "Heimtücke",
    "slug": "harry-heimtücke",
@@ -1879,7 +1915,7 @@ window.ROSTER = {
    "name": "Graf",
    "surname": "Lorkberg",
    "slug": "graf-lorkberg",
-   "level": 40,
+   "level": 41,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1963,7 +1999,7 @@ window.ROSTER = {
    "name": "Najah",
    "surname": "Narkosi",
    "slug": "najah-narkosi",
-   "level": 44,
+   "level": 45,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -1992,6 +2028,18 @@ window.ROSTER = {
    "race": "TAUREN",
    "raceName": "Tauren",
    "cls": "HUNTER",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
+   "name": "Kul",
+   "surname": "Rash",
+   "slug": "kul-rash",
+   "level": 52,
+   "ilvl": null,
+   "race": "ORC",
+   "raceName": "Orc",
+   "cls": "WARRIOR",
    "rank": 5,
    "gender": "MALE"
   },
@@ -2143,7 +2191,7 @@ window.ROSTER = {
    "name": "Liadrin",
    "surname": "Blutklinge",
    "slug": "liadrin-blutklinge",
-   "level": 34,
+   "level": 35,
    "ilvl": null,
    "race": "TAUREN",
    "raceName": "Tauren",
@@ -2155,7 +2203,7 @@ window.ROSTER = {
    "name": "Torek",
    "surname": "Kar",
    "slug": "torek-kar",
-   "level": 44,
+   "level": 45,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -2380,6 +2428,18 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
+   "name": "Nini",
+   "surname": "Sumpfstecher",
+   "slug": "nini-sumpfstecher",
+   "level": 23,
+   "ilvl": null,
+   "race": "UNDEAD",
+   "raceName": "Untoter",
+   "cls": "ROGUE",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
    "name": "Seth",
    "surname": "Brawlings",
    "slug": "seth-brawlings",
@@ -2491,7 +2551,7 @@ window.ROSTER = {
    "name": "Sniffi",
    "surname": "Gonzales",
    "slug": "sniffi-gonzales",
-   "level": 35,
+   "level": 36,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
@@ -2731,7 +2791,7 @@ window.ROSTER = {
    "name": "Shizuka",
    "surname": "Haruno",
    "slug": "shizuka-haruno",
-   "level": 40,
+   "level": 41,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2860,6 +2920,18 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
+   "name": "Thokk",
+   "surname": "Mok",
+   "slug": "thokk-mok",
+   "level": 15,
+   "ilvl": null,
+   "race": "ORC",
+   "raceName": "Orc",
+   "cls": "HUNTER",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
    "name": "Opcode",
    "surname": "Exe",
    "slug": "opcode-exe",
@@ -2868,6 +2940,30 @@ window.ROSTER = {
    "race": "TAUREN",
    "raceName": "Tauren",
    "cls": "DRUID",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
+   "name": "Razor",
+   "surname": "Nightblade",
+   "slug": "razor-nightblade",
+   "level": 18,
+   "ilvl": null,
+   "race": "UNDEAD",
+   "raceName": "Untoter",
+   "cls": "ROGUE",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
+   "name": "Gunnie",
+   "surname": "Hexxerlein",
+   "slug": "gunnie-hexxerlein",
+   "level": 32,
+   "ilvl": null,
+   "race": "ORC",
+   "raceName": "Orc",
+   "cls": "WARLOCK",
    "rank": 5,
    "gender": "MALE"
   },
@@ -2935,13 +3031,13 @@ window.ROSTER = {
    "name": "Dr",
    "surname": "Rantanplan",
    "slug": "dr-rantanplan",
-   "level": 2,
+   "level": 10,
    "ilvl": null,
    "race": "TROLL",
    "raceName": "Troll",
    "cls": "PRIEST",
    "rank": 5,
-   "gender": null
+   "gender": "FEMALE"
   },
   {
    "name": "John",
@@ -2992,42 +3088,6 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
-   "name": "Geraldt",
-   "surname": "Rivia",
-   "slug": "geraldt-rivia",
-   "level": 16,
-   "ilvl": null,
-   "race": "UNDEAD",
-   "raceName": "Untoter",
-   "cls": "PALADIN",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Gunnie",
-   "surname": "Hexxerlein",
-   "slug": "gunnie-hexxerlein",
-   "level": 32,
-   "ilvl": null,
-   "race": "ORC",
-   "raceName": "Orc",
-   "cls": "WARLOCK",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Vexala",
-   "surname": "Gruftlicht",
-   "slug": "vexala-gruftlicht",
-   "level": 25,
-   "ilvl": null,
-   "race": "UNDEAD",
-   "raceName": "Untoter",
-   "cls": "PALADIN",
-   "rank": 5,
-   "gender": "FEMALE"
-  },
-  {
    "name": "Lumos",
    "surname": "Stromausfall",
    "slug": "lumos-stromausfall",
@@ -3036,18 +3096,6 @@ window.ROSTER = {
    "race": "ORC",
    "raceName": "Orc",
    "cls": "MAGE",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Thokk",
-   "surname": "Mok",
-   "slug": "thokk-mok",
-   "level": 15,
-   "ilvl": null,
-   "race": "ORC",
-   "raceName": "Orc",
-   "cls": "HUNTER",
    "rank": 5,
    "gender": "MALE"
   },
@@ -3064,64 +3112,16 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
-   "name": "Kul",
-   "surname": "Rash",
-   "slug": "kul-rash",
-   "level": 52,
-   "ilvl": null,
-   "race": "ORC",
-   "raceName": "Orc",
-   "cls": "WARRIOR",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Oswald",
-   "surname": "Kaputtnig",
-   "slug": "oswald-kaputtnig",
-   "level": 53,
+   "name": "Geraldt",
+   "surname": "Rivia",
+   "slug": "geraldt-rivia",
+   "level": 17,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
-   "cls": "PRIEST",
+   "cls": "PALADIN",
    "rank": 5,
    "gender": "MALE"
-  },
-  {
-   "name": "Razor",
-   "surname": "Nightblade",
-   "slug": "razor-nightblade",
-   "level": 18,
-   "ilvl": null,
-   "race": "UNDEAD",
-   "raceName": "Untoter",
-   "cls": "ROGUE",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Nini",
-   "surname": "Sumpfstecher",
-   "slug": "nini-sumpfstecher",
-   "level": 23,
-   "ilvl": null,
-   "race": "UNDEAD",
-   "raceName": "Untoter",
-   "cls": "ROGUE",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Wurrzag",
-   "surname": "Weirdwaagh",
-   "slug": "wurrzag-weirdwaagh",
-   "level": 9,
-   "ilvl": null,
-   "race": "ORC",
-   "raceName": "Orc",
-   "cls": "SHAMAN",
-   "rank": 5,
-   "gender": null
   }
  ]
 };
