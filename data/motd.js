@@ -1,2 +1,2 @@
 // Automatisch erzeugt von scripts/motd.mjs – nicht von Hand bearbeiten.
-window.MOTD = {"date":"2026-12-28","slug":"bendrig-black"};
+window.MOTD = {"date":"2026-12-29","slug":"grüner-wutbürger"};
