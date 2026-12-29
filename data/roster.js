@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-29T04:09:14.713Z",
+ "updated": "2026-12-29T04:33:49.520Z",
  "maxLevel": 60,
  "members": [
   {
@@ -1219,7 +1219,7 @@ window.ROSTER = {
    "name": "Razer",
    "surname": "Deathadder",
    "slug": "razer-deathadder",
-   "level": 46,
+   "level": 47,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
