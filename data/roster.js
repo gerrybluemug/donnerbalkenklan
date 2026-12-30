@@ -1,6 +1,6 @@
 // Automatisch erzeugt von scripts/update-roster.mjs – nicht von Hand bearbeiten.
 window.ROSTER = {
- "updated": "2026-12-30T03:15:46.394Z",
+ "updated": "2026-12-30T11:57:40.223Z",
  "maxLevel": 60,
  "members": [
   {
@@ -74,6 +74,18 @@ window.ROSTER = {
    "cls": "PALADIN",
    "rank": 3,
    "gender": "MALE"
+  },
+  {
+   "name": "Schatten",
+   "surname": "Quell",
+   "slug": "schatten-quell",
+   "level": 11,
+   "ilvl": null,
+   "race": "TROLL",
+   "raceName": "Troll",
+   "cls": "SHAMAN",
+   "rank": 5,
+   "gender": "FEMALE"
   },
   {
    "name": "Schami",
@@ -1207,7 +1219,7 @@ window.ROSTER = {
    "name": "Razer",
    "surname": "Deathadder",
    "slug": "razer-deathadder",
-   "level": 47,
+   "level": 48,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1291,7 +1303,7 @@ window.ROSTER = {
    "name": "Putris",
    "surname": "Sargbrecher",
    "slug": "putris-sargbrecher",
-   "level": 35,
+   "level": 36,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -1996,18 +2008,6 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
-   "name": "Lyn",
-   "surname": "Blin",
-   "slug": "lyn-blin",
-   "level": 30,
-   "ilvl": null,
-   "race": "WINDSHAPERSKYBORNE",
-   "raceName": "Himmelsgeborener der Windformer",
-   "cls": "WARRIOR",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
    "name": "Biggest",
    "surname": "Puller",
    "slug": "biggest-puller",
@@ -2563,7 +2563,7 @@ window.ROSTER = {
    "name": "Heiisenberg",
    "surname": "Whitee",
    "slug": "heiisenberg-whitee",
-   "level": 52,
+   "level": 53,
    "ilvl": null,
    "race": "ORC",
    "raceName": "Orc",
@@ -2839,7 +2839,7 @@ window.ROSTER = {
    "name": "Razor",
    "surname": "Nightblade",
    "slug": "razor-nightblade",
-   "level": 20,
+   "level": 21,
    "ilvl": null,
    "race": "UNDEAD",
    "raceName": "Untoter",
@@ -2856,6 +2856,18 @@ window.ROSTER = {
    "race": "ORC",
    "raceName": "Orc",
    "cls": "WARLOCK",
+   "rank": 5,
+   "gender": "MALE"
+  },
+  {
+   "name": "Pustillio",
+   "surname": "Schattenzahn",
+   "slug": "pustillio-schattenzahn",
+   "level": 27,
+   "ilvl": null,
+   "race": "TROLL",
+   "raceName": "Troll",
+   "cls": "PRIEST",
    "rank": 5,
    "gender": "MALE"
   },
@@ -3016,18 +3028,6 @@ window.ROSTER = {
    "gender": "MALE"
   },
   {
-   "name": "Schatten",
-   "surname": "Quell",
-   "slug": "schatten-quell",
-   "level": 11,
-   "ilvl": null,
-   "race": "TROLL",
-   "raceName": "Troll",
-   "cls": "SHAMAN",
-   "rank": 5,
-   "gender": "FEMALE"
-  },
-  {
    "name": "Wusch",
    "surname": "Bonk",
    "slug": "wusch-bonk",
@@ -3036,18 +3036,6 @@ window.ROSTER = {
    "race": "UNDEAD",
    "raceName": "Untoter",
    "cls": "ROGUE",
-   "rank": 5,
-   "gender": "MALE"
-  },
-  {
-   "name": "Pustillio",
-   "surname": "Schattenzahn",
-   "slug": "pustillio-schattenzahn",
-   "level": 26,
-   "ilvl": null,
-   "race": "TROLL",
-   "raceName": "Troll",
-   "cls": "PRIEST",
    "rank": 5,
    "gender": "MALE"
   }
